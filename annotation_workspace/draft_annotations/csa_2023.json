@@ -1,0 +1,354 @@
+[
+  {
+    "provision_id": "CSA2023_S1",
+    "act_id": "CSA2023",
+    "section_number": 1,
+    "rule_seq": 1,
+    "heading_en": "Short title and commencement",
+    "text_en": "1. Short title and commencement.—(1) This Act shall be called the Cyber Security Act, 2023.\n(2) It shall come into force immediately.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Cyber Security Act, 2023",
+        "action": "cite short title and commence",
+        "object": "this Act",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(1) This Act shall be called the Cyber Security Act, 2023. (2) It shall come into force immediately."
+      },
+      "4_validity": {
+        "effective_from": "2023-09-18",
+        "effective_to": "2025-05-21",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2023-09-18. Repealed on 2025-05-21 by CSO 2025, s. 50(1) (which contained print typo 'Act No. 38 of 2023', corrected to '39' by Ord. 54 of 2025, s. 3(a)) and subsequently repealed on the same retrospective effective date by CSA 2026, s. 50(1)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 38 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 39 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "CSA2023_S2",
+    "act_id": "CSA2023",
+    "section_number": 2,
+    "rule_seq": 1,
+    "heading_en": "Definitions",
+    "text_en": "2. Definitions.—(1) Unless there is anything repugnant in the subject or context, in this Act—\n(a) \"Appellate Tribunal\" means the Cyber Appellate Tribunal constituted under section 82 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006);\n(b) \"database\" means information, knowledge, facts, basic concepts, or instructions presented in the form of text, image, audio, or video, which:\n  (i) is being or has been prepared in a formalized manner by a computer, computer system, or computer network; and\n  (ii) has been prepared for the purpose of use in a computer, computer system, or computer network;\n(c) \"Agency\" means the National Cyber Security Agency established under section 5;\n(d) \"Computer Emergency Response Team\" or \"Computer Incident Response Team\" means the Computer Emergency Response Team or Computer Incident Response Team described in sub-section (2) of section 9;\n(e) \"computer system\" means an interconnected process among one or more computers or digital devices capable of receiving, transmitting, or storing data-information singly or connected with one another;\n(f) \"Council\" means the National Cyber Security Council constituted under section 12;\n(g) \"Critical Information Infrastructure\" means any physical or virtual information infrastructure declared by the Government which controls, processes, transmits, or stores any data-information or any digital or electronic information and which, if damaged or compromised, may have a harmful impact on:\n  (i) public safety, economic security, or public health; and\n  (ii) national security, state integrity, or sovereignty;\n(h) \"National Computer Emergency Response Team\" means the National Computer Emergency Response Team described in sub-section (1) of section 9;\n(i) \"Tribunal\" means the Cyber Tribunal constituted under section 68 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006);\n(j) \"digital\" means a working system based on binary numbers (0 and 1/binary) or digits, and for the purposes of this Act also includes electrical, digital magnetic, optical, biometric, electrochemical, electromechanical, wireless, or electromagnetic technology;\n(k) \"digital device\" means any electronic, digital, magnetic, optical, or information processing device or system which performs logical, arithmetic, and memory functions by manipulating electronic, digital, magnetic, or optical impulses, and is connected to any digital or computer device system or computer network, and includes all input, output, processing, storage, digital device software, or communication facilities;\n(l) \"Digital Forensic Lab\" means a Digital Forensic Lab described in section 10;\n(m) \"police officer\" means a police officer not below the rank of Inspector;\n(n) \"program\" means instructions expressed in a readable medium with the aid of a device in words, codes, schemes, or any other form enabling a digital device to perform a particular function or achieve a practical result;\n(o) \"Code of Criminal Procedure\" means the Code of Criminal Procedure, 1898 (Act No. V of 1898);\n(p) \"person\" includes any individual or institution, company, partnership business, firm, or other organization, and in the case of a digital device, its controller, and any entity created by law or artificial legal person;\n(q) \"illegal access\" means accessing any computer, digital device, digital network, or digital information system without the permission of any person or authority or in violation of the conditions of such permission, or through such access obstructing the exchange of any data-information, or suspending, disrupting, or stopping its processing, or altering, expanding, adding to, or deleting such data-information, or collecting any data-information through any digital device;\n(r) \"Director General\" means the Director General of the Agency;\n(s) \"defamation\" means defamation as described in section 499 of the Penal Code (Act No. XLV of 1860);\n(t) \"malware\" means any digital or electronic instruction, data-information, program, or app which:\n  (i) alters, distorts, destroys, damages, or impairs any function performed by a computer or digital device, or adversely affects its performance;\n  (ii) attaches itself to another computer or digital device and becomes automatically active when any program, data-information, or instruction of that computer or digital or electronic device is executed or performed, causing harmful alteration or event in that computer or digital or electronic device; or\n  (iii) enables theft of data of a digital or electronic device or automatic access thereto;\n(u) \"spirit of the Liberation War\" means the ideals of nationalism, socialism, democracy, and secularism which inspired our heroic people to dedicate themselves to the national liberation struggle and our heroic martyrs to sacrifice their lives;\n(v) \"cyber security\" means the security of any digital device, computer, or computer system;\n(w) \"service provider\" means:\n  (i) any person who provides users with the ability to communicate by means of a computer or digital process; or\n  (ii) any person, entity, or organization that processes or stores computer data on behalf of such service or users of such service.\n(2) All words and expressions used in this Act which are not defined herein shall have the meanings assigned to them in the Information and Communication Technology Act, 2006.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "provisions and interpretation of the Cyber Security Act, 2023",
+        "action": "define statutory terms used in the Act and incorporate undefined terms from ICT Act 2006 (sub-s. (2))",
+        "object": "defined terms under s. 2(1) and cross-referenced terms in ICT Act 2006",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "Unless there is anything repugnant in the subject or context, in this Act—"
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "2. Definitions.—(1) Unless there is anything repugnant in the subject or context, in this Act— (a) \"Appellate Tribunal\" means... (2) All words and expressions used in this Act which are not defined herein shall have the meanings assigned to them in the Information and Communication Technology Act, 2006."
+      },
+      "4_validity": {
+        "effective_from": "2023-09-18",
+        "effective_to": "2025-05-21",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2023-09-18. Repealed on 2025-05-21 by CSO 2025, s. 50(1) (corrected by Ord. 54 of 2025, s. 3(a)) and CSA 2026, s. 50(1)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 38 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 39 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "CSA2023_S3",
+    "act_id": "CSA2023",
+    "section_number": 3,
+    "rule_seq": 1,
+    "heading_en": "Application of the Act",
+    "text_en": "3. Application of the Act.—(1) If any provision of this Act is inconsistent with any provision of any other law, the provision of this Act shall prevail to the extent of such inconsistency with the provision of the other law.\n(2) Notwithstanding anything contained in sub-section (1), in matters relating to the right to information, the provisions of the Right to Information Act, 2009 (Act No. 20 of 2009) shall remain effective.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the provisions of the Cyber Security Act, 2023",
+        "action": "prevail over inconsistent provisions of any other law, subject to the Right to Information Act, 2009 exception",
+        "object": "inconsistent provisions of any other law / matters relating to the right to information",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "If any provision of this Act is inconsistent with any provision of any other law; Notwithstanding anything contained in sub-section (1), in matters relating to the right to information"
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the provision of this Act shall prevail to the extent of such inconsistency with the provision of the other law. (2) ... the provisions of the Right to Information Act, 2009 (Act No. 20 of 2009) shall remain effective."
+      },
+      "4_validity": {
+        "effective_from": "2023-09-18",
+        "effective_to": "2025-05-21",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2023-09-18. Repealed on 2025-05-21 by CSO 2025, s. 50(1) (corrected by Ord. 54 of 2025, s. 3(a)) and CSA 2026, s. 50(1)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 38 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 39 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Override meta-rule with an explicit Right to Information Act 2009 carve-out in sub-s. (2): reviewers should confirm OBLIGATION vs. NO_EXPLICIT_NORM and whether sub-s. (2) should be split into rule_seq=2."
+    }
+  },
+  {
+    "provision_id": "CSA2023_S4",
+    "act_id": "CSA2023",
+    "section_number": 4,
+    "rule_seq": 1,
+    "heading_en": "Extraterritorial application of the Act",
+    "text_en": "4. Extraterritorial application of the Act.—(1) If any person commits an offence under this Act outside Bangladesh which, if committed in Bangladesh, would be punishable under this Act, then the provisions of this Act shall apply as if he had committed the offence in Bangladesh itself.\n(2) If any person, from outside Bangladesh, commits an offence under this Act inside Bangladesh with the help of any computer, computer system, computer network, or digital device located in Bangladesh, then the provisions of this Act shall apply against such person as if the entire process of the offence had taken place in Bangladesh.\n(3) If any person, from inside Bangladesh, commits an offence under this Act outside Bangladesh, then the provisions of this Act shall apply as if the entire process of the offence had taken place in Bangladesh.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "any person",
+        "action": "commit an offence under this Act outside or across the territorial boundary of Bangladesh",
+        "object": "this Act / computer, computer system, computer network, or digital device located in Bangladesh (sub-s. (2))",
+        "jurisdiction": "extraterritorial — treated as committed in Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "(1) If any person commits an offence under this Act outside Bangladesh which, if committed in Bangladesh, would be punishable under this Act; (2) If any person, from outside Bangladesh, commits an offence under this Act inside Bangladesh with the help of any computer, computer system, computer network, or digital device located in Bangladesh; (3) If any person, from inside Bangladesh, commits an offence under this Act outside Bangladesh"
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "then the provisions of this Act shall apply as if he had committed the offence in Bangladesh itself. ... then the provisions of this Act shall apply against such person as if the entire process of the offence had taken place in Bangladesh."
+      },
+      "4_validity": {
+        "effective_from": "2023-09-18",
+        "effective_to": "2025-05-21",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2023-09-18. Repealed on 2025-05-21 by CSO 2025, s. 50(1) (corrected by Ord. 54 of 2025, s. 3(a)) and CSA 2026, s. 50(1)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 38 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 39 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Jurisdictional/deeming rule: reviewers should confirm OBLIGATION vs. NO_EXPLICIT_NORM, and whether sub-sections (1)–(3) should remain grouped or be split into rule_seq 1–3."
+    }
+  },
+  {
+    "provision_id": "CSA2023_S5",
+    "act_id": "CSA2023",
+    "section_number": 5,
+    "rule_seq": 1,
+    "heading_en": "Establishment of Agency, office, etc.",
+    "text_en": "5. Establishment of Agency, office, etc.—(1) For the purposes of this Act, the Government shall, by notification in the Official Gazette, establish an Agency to be called the National Cyber Security Agency consisting of 1 (one) Director General and such number of Directors as prescribed by rules.\n(2) The head office of the Agency shall be at Dhaka, but the Government may, if necessary, establish branch offices at any place in the country outside Dhaka.\n(3) The Agency shall remain administratively attached to the Information and Communication Technology Division as an attached department.\n(4) The powers, duties, and functions of the Agency shall be prescribed by rules.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Government",
+        "action": "establish the National Cyber Security Agency (attached to ICT Division, head office at Dhaka) and prescribe its powers/duties/functions by rules",
+        "object": "National Cyber Security Agency",
+        "jurisdiction": "Bangladesh (head office at Dhaka)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the Government shall, by notification in the Official Gazette, establish an Agency to be called the National Cyber Security Agency ... The head office of the Agency shall be at Dhaka ... The Agency shall remain administratively attached to the Information and Communication Technology Division ... The powers, duties, and functions of the Agency shall be prescribed by rules."
+      },
+      "4_validity": {
+        "effective_from": "2023-09-18",
+        "effective_to": "2025-05-21",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2023-09-18. Repealed on 2025-05-21 by CSO 2025, s. 50(1) (corrected by Ord. 54 of 2025, s. 3(a)) and CSA 2026, s. 50(1), with institutional continuity savings under CSO 2025, s. 50(5)(a),(c) and CSA 2026, s. 50(6)(a),(c)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 38 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "all movable and immovable properties, documents, and liabilities, if any, of the Cyber Security Agency established thereunder shall vest in the National Cyber Security Agency"
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 39 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S50",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "all movable and immovable properties, documents, and liabilities, if any, of the Cyber Security Agency established thereunder shall vest in the National Cyber Security Agency"
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "CSA2023_S5",
+    "act_id": "CSA2023",
+    "section_number": 5,
+    "rule_seq": 2,
+    "heading_en": "Establishment of Agency, office, etc.",
+    "text_en": "5. Establishment of Agency, office, etc.—(1) For the purposes of this Act, the Government shall, by notification in the Official Gazette, establish an Agency to be called the National Cyber Security Agency consisting of 1 (one) Director General and such number of Directors as prescribed by rules.\n(2) The head office of the Agency shall be at Dhaka, but the Government may, if necessary, establish branch offices at any place in the country outside Dhaka.\n(3) The Agency shall remain administratively attached to the Information and Communication Technology Division as an attached department.\n(4) The powers, duties, and functions of the Agency shall be prescribed by rules.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Government",
+        "action": "establish branch offices of the Agency",
+        "object": "branch offices of the National Cyber Security Agency",
+        "jurisdiction": "any place in Bangladesh outside Dhaka"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "if necessary"
+      },
+      "3_deontic": {
+        "deontic_modality": "PERMISSION",
+        "evidence_quote_en": "the Government may, if necessary, establish branch offices at any place in the country outside Dhaka."
+      },
+      "4_validity": {
+        "effective_from": "2023-09-18",
+        "effective_to": "2025-05-21",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2023-09-18. Repealed on 2025-05-21 by CSO 2025, s. 50(1) and CSA 2026, s. 50(1), with institutional continuity savings."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 38 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "all movable and immovable properties, documents, and liabilities, if any, of the Cyber Security Agency established thereunder shall vest in the National Cyber Security Agency"
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S50",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Act, 2023 (Act No. 39 of 2023), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S50",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "all movable and immovable properties, documents, and liabilities, if any, of the Cyber Security Agency established thereunder shall vest in the National Cyber Security Agency"
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  }
+]

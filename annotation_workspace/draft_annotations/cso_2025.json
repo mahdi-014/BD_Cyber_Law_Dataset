@@ -1,0 +1,333 @@
+[
+  {
+    "provision_id": "CSO2025_S1",
+    "act_id": "CSO2025",
+    "section_number": 1,
+    "rule_seq": 1,
+    "heading_en": "Short title and commencement",
+    "text_en": "1. Short title and commencement.—(1) This Ordinance shall be called the Cyber Security Ordinance, 2025.\n(2) It shall come into force immediately.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Cyber Security Ordinance, 2025",
+        "action": "cite short title and commence",
+        "object": "this Ordinance",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(1) This Ordinance shall be called the Cyber Security Ordinance, 2025. (2) It shall come into force immediately."
+      },
+      "4_validity": {
+        "effective_from": "2025-05-21",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated and commenced on 2025-05-21. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with savings in s. 51(2); however, CSA 2026 s. 1(2) deems CSA 2026 effective retrospectively from 2025-05-21 (retrospective overlap)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Retrospective overlap between CSO 2025 publication/commencement (2025-05-21) and CSA 2026 retrospective commencement date (2025-05-21; published 2026-04-10)."
+    }
+  },
+  {
+    "provision_id": "CSO2025_S2",
+    "act_id": "CSO2025",
+    "section_number": 2,
+    "rule_seq": 1,
+    "heading_en": "Definitions",
+    "text_en": "2. Definitions.—(1) Unless there is anything repugnant in the subject or context, in this Ordinance—\n(a) \"Appellate Tribunal\" means the Cyber Appellate Tribunal constituted under section 82 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006);\n(b) \"data-repository\" means information, digital documents with or without digital signatures or electronic files, knowledge, facts, basic concepts, or instructions presented in the form of text, image, audio, or video, which—\n  (i) are being or have been prepared in a formal manner by any computer, tablet, smartphone, digital wearables, Internet of Things (IoT) device, computer system, computer network, artificial intelligence software agent, large language model or tool, etc.; and\n  (ii) are intended to be used in any computer, tablet, smartphone, digital wearables, computer system, computer network, artificial intelligence software agent, large language model or tool, etc.;\n(c) \"Agency\" means the National Cyber Security Agency established under section 5;\n(d) \"Computer Emergency Response Team\" or \"Computer Incident Response Team\" means the Computer Emergency Response Team or Computer Incident Response Team described in sub-section (2) of section 9;\n(e) \"computer system\" means an interconnected process among one or more computers or digital devices which, individually or connected to each other, is capable of receiving, transmitting, or storing data-information;\n(f) \"computer data\" means any representation of facts, data, or concepts in a form suitable for processing in a computer system, including a program suitable to cause a computer system to perform a particular function;\n(g) \"Council\" means the National Cyber Security Council constituted under section 12;\n(h) \"Critical Information Infrastructure (CII)\" means any physical or virtual information infrastructure declared by the Government which controls, processes, transmits, or stores any data-information or any digital or electronic information and which, if damaged or compromised, could have an adverse impact on—\n  (i) public safety, or economic security, or public health; and\n  (ii) national security or state integrity or sovereignty;\n(i) \"Global Threat Intelligence\" means a work-process or methodology through which information and logs of global threats and risks to cyber security of critical information infrastructure, economy, health, and other critical hardware and software sectors are collected, analysed, and reported, with the objective of reporting accurate and relevant information and proposing cyber defence and strategic solutions to assist any person, artificial intelligence agent, institution, and state in taking preventive measures against such threats;\n(j) \"National Computer Emergency Response Team (National Cyber Emergency Response Team-NCERT)\" means a Government-approved entity which examines, forecasts, and reviews cyber attacks and cyber security-related incidents, assists in building and disseminating technical knowledge for the enforcement of cyber security laws, and provides all types of technical assistance for legal investigation of cyber crimes;\n(k) \"National Cyber Security Operation Center (National Security Operation Center-NSOC)\" means a state-supported body working to ensure national-level cyber security of a country; it plays a central role in ensuring the security of nationally critical infrastructure (such as electricity, energy, healthcare, banking, communication systems) and government data systems; the National Cyber Security Operation Center generally conducts analysis to identify, prevent, respond to, and take subsequent action against cyber threats; it plays an active role in preventing cyber attacks against the state, cyber terrorism, and attacks targeting critical infrastructure; alongside this, it coordinates with international cyber security partners and assists in various programmes including cyber security awareness training; in addition, the National Cyber Security Operation Center may act as a regulatory body that operates and accredits all public and private security operation centres in the country and ensures adherence to proper rules and regulations; and the National Cyber Security Operation Center acts as the coordinator among all security operation centres in the country and monitors their activities and Key performance Indicator-KPI;\n(l) \"Tribunal\" means the Cyber Tribunal constituted under section 68 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006);\n(m) \"traffic data\" means any computer data relating to a communication conducted through a computer system, generated by a computer system forming part of the chain of communication or by a similar artificial intelligence system, indicating the communication's origin, destination, route, time, date, size, duration, or type of underlying service;\n(n) \"digital\" means binary digits (0 and 1/binary) or digit-based operating methods and, for the purposes of this Ordinance, shall also include electrical, electronic, digital magnetic, optical, biometric, electrochemical, electromechanical, wireless or electro-magnetic technology, artificial intelligence technology, blockchain, large language model, and machine vision;\n(o) \"digital device\" means any electronic, digital, magnetic, optical, or information processing apparatus or system which performs logical, arithmetic, and memory functions by using electronic, digital, magnetic, or optical impulses, and is connected to any digital or computer device system or computer network, and shall also include all input, output, processing, storage, digital device software, or communication facilities in which software, API, coding, software applications, algorithms, data-driven decision-making processes operate, or in which artificial intelligence tools operate, on which websites or portals run, quantum computing, blockchain computing, machine learning, gaming, computer-aided manufacturing, machine vision, blockchain, large language model, cloud computing, Internet of Things (IoT), and related modern computing or software or apps operate;\n(clause ta) \"digital forensic lab\" means an approved laboratory ensuring compliance with national laws, international standards, various cyber security protocols, and internationally recognised compliance, established with the necessary technical capability to collect, preserve, analyse, and present digital evidence in a legally admissible manner;\n(clause tha) \"digital child sexual abuse material\" means any material or representation, in any medium, created using any digital or electronic means, which—\n  (i) visually, audibly, or textually, or otherwise, depicts or describes real or simulated sexually explicit conduct, or any sexual organ, or sexual exploitation or abuse, or sexual service, or sexual communication with another person including a child, or a sexual offence as defined under applicable law, occurring in relation to or in the presence of a child as defined in sections 2(17) and 4 of the Children Act, 2013 (Act No. 24 of 2013); or\n  (ii) visually, audibly, or textually, or otherwise, induces, incites, encourages, or directs a child to engage in or observe any real or simulated sexual conduct, or to display any sexual organ, or to engage in or assist in sexual exploitation or abuse or sexual service, or to engage in or observe sexual communication with another person including a child, or to engage in or assist in other sexual offences defined under applicable law (including paying or receiving payment for sexual services), or controlling a child for sexual exploitation, or luring a child for sexual purposes; or\n  (iii) visually, audibly, or textually, or otherwise, by inducement, incitement, encouragement, threat, or direction, through any assistance or arrangement, causes a child to engage in or observe any real or simulated sexual conduct, or to display any sexual organ, or to engage in or assist in sexual exploitation or abuse or sexual service, or to engage in or observe sexual communication with another person including a child, or to engage in or assist in other sexual offences defined under applicable law (including paying or receiving payment for sexual services), controlling a child for sexual exploitation, or luring a child for sexual purposes:\n  Provided that it shall be immaterial whether such material was created with the intention of causing or inducing sexual arousal or gratification:\n  Provided further that any such material clearly created and/or used solely for legitimate purposes in the interest of law enforcement or criminal investigation, medical service, authorised research, education, or media reporting shall not fall within the scope of this definition;\n(clause da) \"police officer\" means a police officer not below the rank of Sub-Inspector;\n(clause dha) \"program\" means instructions expressed in words, codes, schemes, or in any other form in a machine-readable medium, capable of causing a digital device to perform a particular task or achieve a particular result;\n(clause na) \"Code of Criminal Procedure\" means the Code of Criminal Procedure, 1898 (Act No. V of 1898);\n(clause pa) \"person\" includes any individual or institution, company, partnership business, firm, or other association, in the case of a digital device the person controlling it, and any entity created by law or artificial legal entity;\n(clause pha) \"illegal access\" means entry into any computer, digital device, digital network, or digital information system without the permission of any person or authority or in violation of the conditions of such permission, or through such entry obstructing the exchange of data-information of such information system, or suspending, disrupting, or stopping its processing, or altering, modifying, adding to, or deleting such data-information, or collecting any data-information through any digital device; removing data-information from cache, deleting or removing software logs, traces, or records, or as the case may be, transferring or blocking them, which shall also be referred to as intrusion or hacking;\n(clause ba) \"physical infrastructure\" includes all types of hardware-based components and technologies supporting the operation of digital networks and virtual environments; data centres, servers and computer hardware, networking infrastructure, internet exchange points, Internet of Things (IoT), Wi-Fi networks, telecommunications networks including 4G or 5G and new communication technology networks, satellite systems, satellite internet and communication towers, electricity and energy transmission and distribution networks used in communication technology, underground and riverbed cables, submarine cables, overhead fibre cables, and optical transmission networks;\n(clause bha) \"Director General\" means the Director General of the Agency;\n(clause ma) \"malware\" means any such digital or electronic instruction, data-information, program, or apps which—\n  (i) alters, distorts, destroys, damages, or impairs a function performed by any computer or digital device, or adversely affects its performance, or expands the limit or depth of access rights; or\n  (ii) attaches itself (whether a person, automated software tool, or artificial intelligence agent or tool) to another computer or digital device and becomes automatically active when executing a program, data-information, or instruction or performing any function of that computer or digital or electronic device, thereby causing any harmful change or incident in that computer or digital or electronic device; or\n  (iii) steals data, alters and distorts data, infiltrates artificial intelligence-generated data, or creates an opportunity for automated entry by a human or non-human AI agent into any digital or electronic device, or alters coding or algorithms;\n(clause ya) \"sexual harassment\" means—\n  (i) harassing in cyber space by repeatedly demanding nude images, or proposing unlawful physical relations in cyber space by abusing administrative or professional authority; or\n  (ii) sending unsolicited images of a person's genitalia, sexually suggestive material, or pornographic material in cyber space, or transforming or sexualising a person's image into pornographic material using any technology without that person's consent; or\n  (iii) issuing threats for not responding to a relationship proposal in cyber space, or attempting to establish sexual relations through enticement or threat;\n(clause ra) \"revenge porn\" means disseminating intimate or private images, videos, or similar data of a person without that person's permission, using any technology, with intent to cause harm to that person;\n(clause la) \"cyber security\" means the protection of physical infrastructure in cyber space including digital devices, computers, tablets, smartphones, digital wearables, computer systems, computer data, signalling data, traffic data, data centres, and clouds, alongside protection of personal, institutional, financial, and business data, public and private software, APIs, coding, software algorithms, artificial intelligence tools, and ensuring proper access solely by authorised persons within proper and authorised access limits on portals or networks, including access of any person as well as artificial intelligence agent or tool in such matters, and the right of citizens to uninterrupted access to the internet shall also be included therein;\n(clause sha) \"cyber space\" means all physical and virtual worlds of all interconnected digital devices and digital networks (such as internet, telecommunication systems, computer networks, quantum computing, blockchain computing, machine learning and artificial intelligence networks, gaming networks, computer-aided manufacturing, machine vision, cloud computing, Internet of Things, social media, and all other most modern electronic and optical communication systems where all kinds of human and non-human online activities including data creation, data mirroring, access, transmission, storage, and management occur; digital devices, computers, computer systems, computer data, signalling data, traffic data, and artificial intelligence-generated data shall also be included therein;\n(clause ssa) \"signalling data\" means information relating to connection establishment or connection setup among digital devices, servers, and networks;\n(clause sa) \"Security Operation Center (SOC)\" means a centre that works to ensure the security of the digital infrastructure and assets of a specific organisation or institution; it generally identifies and prevents cyber threats to the institution's IT systems, ensures data security, and assists in detecting and preventing unauthorised or harmful activities; the Security Operation Center monitors internal and external threats to the institution (such as phishing, malware, ransomware, data leaks) and abnormal network traffic; and plays a strategic role in ensuring continuity of operations of the institution, adhering to industry standards/compliance, and improving the standard of the security environment;\n(clause ha) \"service provider\" means—\n  (i) any person, software creator, algorithm developer, or virtual artificial intelligence agent developer who provides any user with the ability to communicate by means of a computer or digital process; or\n  (ii) any such person, software creator, algorithm developer, virtual artificial intelligence agent developer, entity, or organisation who or which processes or stores computer data on behalf of such service or any user of such service; or\n  (iii) an ISO or IEC-standard information and communication technology laboratory recognised by the Agency which operates software testing laboratories, cyber security penetration testing laboratories, testing of products used in cyber space, cyber security assessment, certification of cyber security products or services, auditing of cyber security management systems, and issuance of cyber security reports, as well as such service-providing institution and the service-providing technicians or auditors engaged by it; or\n  (iv) third-party service-providing institutions that operate or monitor cyber security (cyber security operation centres) and the service-providing technicians or experts engaged by them; or\n  (v) institutions or service providers engaged in VLSI or semiconductor design, testing, or manufacturing processes involved in cyber security, and the relevant service-providing testers, designers, and technicians engaged in such institutions;\n(clause rra) \"sextortion\" means a form of fraud or extortion by which an attempt is made to obtain money, advantages, or physical relations by threatening to disclose intimate or private images or videos of a person through possessing or claiming to possess them.\n(2) All words and expressions used in this Ordinance but not defined herein shall have the same meanings as assigned to them in the Information and Communication Technology Act, 2006 (Act No. 39 of 2006).",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "provisions and interpretation of the Cyber Security Ordinance, 2025",
+        "action": "define statutory terms used in the Ordinance and incorporate undefined terms from ICT Act 2006 (sub-s. (2))",
+        "object": "defined terms under s. 2(1) and cross-referenced terms in ICT Act 2006",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "Unless there is anything repugnant in the subject or context, in this Ordinance—"
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "2. Definitions.—(1) Unless there is anything repugnant in the subject or context, in this Ordinance— (a) \"Appellate Tribunal\" means... (2) All words and expressions used in this Ordinance but not defined herein shall have the same meanings as assigned to them in the Information and Communication Technology Act, 2006 (Act No. 39 of 2006)."
+      },
+      "4_validity": {
+        "effective_from": "2025-05-21",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated on 2025-05-21. Clauses (la) and (sha) were amended on 2025-10-22 by Ord. 54 of 2025, s. 2. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with savings in s. 51(2); retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21)."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "CSO_AMEND_2025_S2",
+          "target_scope": "clause",
+          "certainty": "explicit",
+          "evidence_quote_en": "In section 2 of the Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025), ... (a) in clause (la), after the words \"access to a tool\", the word \"shall mean\" shall be added; and (b) in clause (sha), for the words and semicolon \"activity occurs;\", the words and parenthesis \"activity occurs) and\" shall be substituted."
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Retrospective overlap with CSA 2026 s. 1(2). Also clauses (ta)-(ba), (ya), (ra), and (rra) had minor OCR artifacts in the Bengali source text resolved from statutory context and should receive final visual check against the official Gazette PDF."
+    }
+  },
+  {
+    "provision_id": "CSO2025_S3",
+    "act_id": "CSO2025",
+    "section_number": 3,
+    "rule_seq": 1,
+    "heading_en": "Applicability of the Ordinance",
+    "text_en": "3. Applicability of the Ordinance.—(1) If any provision of this Ordinance is inconsistent with any provision of any other law, the provision of this Ordinance shall prevail to the extent of such inconsistency with the corresponding provision of that other law.\n(2) Notwithstanding anything contained in sub-section (1), in matters relating to the right to information, the provisions of the Right to Information Act, 2009 (Act No. 20 of 2009) shall remain effective.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the provisions of the Cyber Security Ordinance, 2025",
+        "action": "prevail over inconsistent provisions of any other law, subject to the Right to Information Act, 2009 exception",
+        "object": "inconsistent provisions of any other law / matters relating to the right to information",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "If any provision of this Ordinance is inconsistent with any provision of any other law; Notwithstanding anything contained in sub-section (1), in matters relating to the right to information"
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the provision of this Ordinance shall prevail to the extent of such inconsistency with the corresponding provision of that other law. (2) ... the provisions of the Right to Information Act, 2009 (Act No. 20 of 2009) shall remain effective."
+      },
+      "4_validity": {
+        "effective_from": "2025-05-21",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated on 2025-05-21. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with savings in s. 51(2); retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Override meta-rule with RTI Act 2009 carve-out in sub-s. (2) (confirm OBLIGATION vs. NO_EXPLICIT_NORM and optional rule_seq=2 split). Also retrospective overlap with CSA 2026 s. 1(2)."
+    }
+  },
+  {
+    "provision_id": "CSO2025_S4",
+    "act_id": "CSO2025",
+    "section_number": 4,
+    "rule_seq": 1,
+    "heading_en": "Extraterritorial application of the Ordinance",
+    "text_en": "4. Extraterritorial application of the Ordinance.—(1) If any citizen of Bangladesh commits any offence under this Ordinance outside Bangladesh which, if committed in Bangladesh, would have been punishable under this Ordinance, the provisions of this Ordinance shall apply as if he had committed the said offence in Bangladesh.\n(2) If any person commits any offence under this Ordinance within Bangladesh from outside Bangladesh with the help of any computer, computer system, computer network, or digital device situated in Bangladesh, the provisions of this Ordinance shall apply against such person as if the entire process of the said offence had taken place in Bangladesh.\n(3) If any person commits any offence under this Ordinance outside Bangladesh from within Bangladesh, the provisions of this Ordinance shall apply as if the entire process of the said offence had taken place in Bangladesh.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "any citizen of Bangladesh (sub-s. (1)); any person (sub-ss. (2) and (3))",
+        "action": "commit an offence under this Ordinance outside or across the territorial boundary of Bangladesh",
+        "object": "this Ordinance / computer, computer system, computer network, or digital device situated in Bangladesh (sub-s. (2))",
+        "jurisdiction": "extraterritorial — treated as committed in Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "(1) If any citizen of Bangladesh commits any offence under this Ordinance outside Bangladesh which, if committed in Bangladesh, would have been punishable under this Ordinance; (2) If any person commits any offence under this Ordinance within Bangladesh from outside Bangladesh with the help of any computer, computer system, computer network, or digital device situated in Bangladesh; (3) If any person commits any offence under this Ordinance outside Bangladesh from within Bangladesh"
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the provisions of this Ordinance shall apply as if he had committed the said offence in Bangladesh. ... the provisions of this Ordinance shall apply against such person as if the entire process of the said offence had taken place in Bangladesh."
+      },
+      "4_validity": {
+        "effective_from": "2025-05-21",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated on 2025-05-21. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with savings in s. 51(2); retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21). Note: sub-s. (1) narrows subject from 'any person' (in ICT 2006 / DSA 2018 / CSA 2023) to 'any citizen of Bangladesh'."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Jurisdictional/deeming rule (confirm OBLIGATION vs. NO_EXPLICIT_NORM and optional split into rule_seq 1–3, especially since sub-s. (1) covers 'any citizen of Bangladesh' while (2)-(3) cover 'any person'). Also retrospective overlap with CSA 2026 s. 1(2)."
+    }
+  },
+  {
+    "provision_id": "CSO2025_S5",
+    "act_id": "CSO2025",
+    "section_number": 5,
+    "rule_seq": 1,
+    "heading_en": "Formation of Agency, office, etc.",
+    "text_en": "5. Formation of Agency, office, etc.—(1) For the purposes of this Ordinance, the Government shall, by notification in the Official Gazette, establish an agency to be called the National Cyber Security Agency consisting of 1 (one) Director General and such number of Directors as may be prescribed by rules.\n(2) The head office of the Agency shall be at Dhaka, but the Government may, if necessary, establish branch offices thereof at any place in the country outside Dhaka.\n(3) The Agency shall remain administratively an attached department of the Information and Communication Technology Division.\n(4) The duties and functions of the Agency shall be prescribed by rules.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Government",
+        "action": "establish the National Cyber Security Agency (attached to ICT Division, head office at Dhaka) and prescribe its duties and functions by rules",
+        "object": "National Cyber Security Agency",
+        "jurisdiction": "Bangladesh (head office at Dhaka)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the Government shall, by notification in the Official Gazette, establish an agency to be called the National Cyber Security Agency ... The head office of the Agency shall be at Dhaka ... The Agency shall remain administratively an attached department of the Information and Communication Technology Division. ... The duties and functions of the Agency shall be prescribed by rules."
+      },
+      "4_validity": {
+        "effective_from": "2025-05-21",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated on 2025-05-21. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with continuity savings in CSA 2026, s. 51(2) and s. 50(6)(g); retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Retrospective overlap with CSA 2026 s. 1(2)."
+    }
+  },
+  {
+    "provision_id": "CSO2025_S5",
+    "act_id": "CSO2025",
+    "section_number": 5,
+    "rule_seq": 2,
+    "heading_en": "Formation of Agency, office, etc.",
+    "text_en": "5. Formation of Agency, office, etc.—(1) For the purposes of this Ordinance, the Government shall, by notification in the Official Gazette, establish an agency to be called the National Cyber Security Agency consisting of 1 (one) Director General and such number of Directors as may be prescribed by rules.\n(2) The head office of the Agency shall be at Dhaka, but the Government may, if necessary, establish branch offices thereof at any place in the country outside Dhaka.\n(3) The Agency shall remain administratively an attached department of the Information and Communication Technology Division.\n(4) The duties and functions of the Agency shall be prescribed by rules.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Government",
+        "action": "establish branch offices of the Agency",
+        "object": "branch offices of the National Cyber Security Agency",
+        "jurisdiction": "any place in Bangladesh outside Dhaka"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "if necessary"
+      },
+      "3_deontic": {
+        "deontic_modality": "PERMISSION",
+        "evidence_quote_en": "the Government may, if necessary, establish branch offices thereof at any place in the country outside Dhaka."
+      },
+      "4_validity": {
+        "effective_from": "2025-05-21",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated on 2025-05-21. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with continuity savings in s. 51(2); retrospective overlap with CSA 2026 s. 1(2)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Retrospective overlap with CSA 2026 s. 1(2)."
+    }
+  }
+]

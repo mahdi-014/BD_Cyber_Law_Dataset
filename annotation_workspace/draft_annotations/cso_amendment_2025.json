@@ -1,0 +1,239 @@
+[
+  {
+    "provision_id": "CSO_AMEND_2025_S1",
+    "act_id": "CSO_AMEND_2025",
+    "section_number": 1,
+    "rule_seq": 1,
+    "heading_en": "Short title and commencement",
+    "text_en": "1. Short title and commencement.—(1) This Ordinance shall be called the Cyber Security (Amendment) Ordinance, 2025.\n(2) It shall come into force immediately.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Cyber Security (Amendment) Ordinance, 2025",
+        "action": "cite short title and commence",
+        "object": "this Ordinance",
+        "jurisdiction": "Bangladesh (amending CSO 2025)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(1) This Ordinance shall be called the Cyber Security (Amendment) Ordinance, 2025. (2) It shall come into force immediately."
+      },
+      "4_validity": {
+        "effective_from": "2025-10-22",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated and commenced on 2025-10-22. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with savings in s. 51(2); retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21; published 2026-04-10)."
+    }
+  },
+  {
+    "provision_id": "CSO_AMEND_2025_S2",
+    "act_id": "CSO_AMEND_2025",
+    "section_number": 2,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 2 of Ordinance 25 of 2025",
+    "text_en": "2. Amendment of section 2 of Ordinance No. 25 of 2025.—In section 2 of the Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025), hereinafter referred to as the said Ordinance—\n(a) in clause (la), after the words \"access to a tool\", the word \"shall mean\" shall be added; and\n(b) in clause (sha), for the words and semicolon \"activity occurs;\", the words and parenthesis \"activity occurs) and\" shall be substituted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting CSO 2025, s. 2)",
+        "action": "add 'shall mean' in clause (la) and substitute 'activity occurs) and' for 'activity occurs;' in clause (sha)",
+        "object": "clauses (la) and (sha) of section 2 of CSO 2025 (Ordinance No. 25 of 2025)",
+        "jurisdiction": "Bangladesh (amending CSO 2025)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "in clause (la), after the words \"access to a tool\", the word \"shall mean\" shall be added; and (b) in clause (sha), for the words and semicolon \"activity occurs;\", the words and parenthesis \"activity occurs) and\" shall be substituted."
+      },
+      "4_validity": {
+        "effective_from": "2025-10-22",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated on 2025-10-22. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with savings in s. 51(2); retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21)."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "CSO2025_S2",
+          "target_scope": "clause",
+          "certainty": "explicit",
+          "evidence_quote_en": "In section 2 of the Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025), ... (a) in clause (la), ... \"shall mean\" shall be added; and (b) in clause (sha), ... \"activity occurs) and\" shall be substituted."
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure amending/insertion-and-substitution rule (confirm NO_EXPLICIT_NORM vs. OBLIGATION). Also retrospective overlap with CSA 2026 s. 1(2)."
+    }
+  },
+  {
+    "provision_id": "CSO_AMEND_2025_S3",
+    "act_id": "CSO_AMEND_2025",
+    "section_number": 3,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 50 of Ordinance 25 of 2025",
+    "text_en": "3. Amendment of section 50 of Ordinance No. 25 of 2025.—In section 50 of the said Ordinance—\n(a) in sub-section (1), for the figures, words and parentheses \"(Act No. 38 of 2023)\", the figures, words and parentheses \"(Act No. 39 of 2023)\" shall be substituted; and\n(b) after sub-section (4), the following new sub-section (4a) shall be inserted, namely—\n\"(4a) Any case or other proceeding pending before any court or tribunal, or any case or action under investigation before any police officer or any other authority, for the offence of committing or abetting the offences described in sections 21, 24, 25, 26, 27, 28, 29, and 31 of the Digital Security Act, 2018 (Act No. 46 of 2018), repealed by the said Act, shall be cancelled and no further action shall be taken in respect thereof, and any sentence and fine imposed by any court or tribunal under the said sections shall be deemed to be cancelled.\".",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting CSO 2025, s. 50(1))",
+        "action": "substitute \"(Act No. 39 of 2023)\" for \"(Act No. 38 of 2023)\" in reference to CSA 2023",
+        "object": "sub-section (1) of section 50 of CSO 2025 (Ordinance No. 25 of 2025)",
+        "jurisdiction": "Bangladesh (amending CSO 2025)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(a) in sub-section (1), for the figures, words and parentheses \"(Act No. 38 of 2023)\", the figures, words and parentheses \"(Act No. 39 of 2023)\" shall be substituted;"
+      },
+      "4_validity": {
+        "effective_from": "2025-10-22",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated on 2025-10-22. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with savings in s. 51(2); retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21). Note that this corrects the Act number citation typo in CSO 2025 s. 50(1)."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "In section 50 of the said Ordinance— (a) in sub-section (1), for the figures, words and parentheses \"(Act No. 38 of 2023)\", the figures, words and parentheses \"(Act No. 39 of 2023)\" shall be substituted;"
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure citation-substitution clause coded as NO_EXPLICIT_NORM (consistent with prior amendment-substitution drafts); human reviewers should confirm whether \"shall be substituted\" is treated as NO_EXPLICIT_NORM or OBLIGATION."
+    }
+  },
+  {
+    "provision_id": "CSO_AMEND_2025_S3",
+    "act_id": "CSO_AMEND_2025",
+    "section_number": 3,
+    "rule_seq": 2,
+    "heading_en": "Amendment of section 50 of Ordinance 25 of 2025",
+    "text_en": "3. Amendment of section 50 of Ordinance No. 25 of 2025.—In section 50 of the said Ordinance—\n(a) in sub-section (1), for the figures, words and parentheses \"(Act No. 38 of 2023)\", the figures, words and parentheses \"(Act No. 39 of 2023)\" shall be substituted; and\n(b) after sub-section (4), the following new sub-section (4a) shall be inserted, namely—\n\"(4a) Any case or other proceeding pending before any court or tribunal, or any case or action under investigation before any police officer or any other authority, for the offence of committing or abetting the offences described in sections 21, 24, 25, 26, 27, 28, 29, and 31 of the Digital Security Act, 2018 (Act No. 46 of 2018), repealed by the said Act, shall be cancelled and no further action shall be taken in respect thereof, and any sentence and fine imposed by any court or tribunal under the said sections shall be deemed to be cancelled.\".",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "courts, tribunals, police officers, and any other authority",
+        "action": "cancel pending cases/proceedings and investigations, take no further action, and deem imposed sentences and fines cancelled",
+        "object": "cases, proceedings, investigations, sentences, and fines for committing or abetting offences under sections 21, 24, 25, 26, 27, 28, 29, and 31 of the repealed Digital Security Act, 2018 (Act No. 46 of 2018)",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "Any case or other proceeding pending before any court or tribunal, or any case or action under investigation before any police officer or any other authority, for the offence of committing or abetting the offences described in sections 21, 24, 25, 26, 27, 28, 29, and 31 of the Digital Security Act, 2018 (Act No. 46 of 2018), repealed by the said Act"
+      },
+      "3_deontic": {
+        "deontic_modality": "PROHIBITION",
+        "evidence_quote_en": "shall be cancelled and no further action shall be taken in respect thereof, and any sentence and fine imposed by any court or tribunal under the said sections shall be deemed to be cancelled."
+      },
+      "4_validity": {
+        "effective_from": "2025-10-22",
+        "effective_to": "2026-04-10",
+        "temporal_uncertainty": true,
+        "note": "Promulgated on 2025-10-22. Inserts sub-section (4a) into CSO 2025 s. 50 retroactively abating proceedings under repealed DSA 2018 ss. 21, 24, 25, 26, 27, 28, 29, and 31. Repealed by CSA 2026, s. 51(1) (published 2026-04-10) with savings in s. 51(2); retrospective overlap with CSA 2026 s. 1(2) (deemed effective 2025-05-21)."
+      },
+      "5_succession": [
+        {
+          "relation": "INSERTS",
+          "related_provision_id": "CSO2025_S50",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "(b) after sub-section (4), the following new sub-section (4a) shall be inserted, namely—"
+        },
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025) and the Cyber Security (Amendment) Ordinance, 2025 (Ordinance No. 54 of 2025), hereinafter referred to as the said Ordinances, are hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2026_S51",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), any act done, measure taken, or proceeding initiated under the said Ordinances shall be deemed to have been done, taken, or initiated under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Inserted sub-section (4a) combines mandatory cancellation/abatement (\"shall be cancelled\" / \"deemed to be cancelled\"), a prohibition (\"no further action shall be taken\"), and references repealed DSA 2018 sections 21, 24, 25, 26, 27, 28, 29, and 31 (potentially intersecting with CSA 2023 s. 59 savings); human legal reviewers should verify whether cancellation and non-action warrant separate rule_seq entries."
+    }
+  }
+]

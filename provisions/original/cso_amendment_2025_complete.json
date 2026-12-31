@@ -1,0 +1,83 @@
+{
+  "act_id": "CSO_AMEND_2025",
+  "act_name": "Cyber Security (Amendment) Ordinance, 2025",
+  "act_number": "Ordinance 54 of 2025",
+  "enactment_date": "2025-10-22",
+  "gazette_file": "sources/gazettes/07_2025-10-22_Cyber_Security_Amendment_Ord_2025_Ord54.pdf",
+  "dataset_language": "en",
+  "primary_source_language": "bn",
+  "generated_on": "2026-12-30",
+  "policy": "Complete raw original enacted Gazette text only. No versions, amendments, repeals, or annotations mixed in.",
+  "total_provisions": 3,
+  "provisions": [
+    {
+      "seq": 1,
+      "provision_id": "CSO_AMEND_2025_S1",
+      "act_id": "CSO_AMEND_2025",
+      "act_name": "Cyber Security (Amendment) Ordinance, 2025",
+      "act_number": "Ordinance 54 of 2025",
+      "section_number": 1,
+      "chapter": "Amendment Ordinance",
+      "heading_en": "Short title and commencement",
+      "heading_bn": "সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+      "dataset_language": "en",
+      "source": {
+        "gazette_file": "sources/gazettes/07_2025-10-22_Cyber_Security_Amendment_Ord_2025_Ord54.pdf",
+        "source_language": "bn",
+        "enactment_date": "2025-10-22",
+        "pdf_pages": "1",
+        "gazette_pages": "10841",
+        "source_text_sha256": "caabeb2d203ac0ecea33eac09516145e33ab73fcc7f10ed5d31c38878594a38f"
+      },
+      "source_text_bn": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন।—(১) এই অধ্যাদেশ সাইবার সুরক্ষা (সংশোধন) অধ্যাদেশ, ২০২৫ নামে অভিহিত হইবে।\n(২) ইহা অবিলম্বে কার্যকর হইবে।",
+      "text_en": "1. Short title and commencement.—(1) This Ordinance shall be called the Cyber Security (Amendment) Ordinance, 2025.\n(2) It shall come into force immediately.",
+      "english_text_status": "faithful_translation_from_bn_gazette_pending_legal_review"
+    },
+    {
+      "seq": 2,
+      "provision_id": "CSO_AMEND_2025_S2",
+      "act_id": "CSO_AMEND_2025",
+      "act_name": "Cyber Security (Amendment) Ordinance, 2025",
+      "act_number": "Ordinance 54 of 2025",
+      "section_number": 2,
+      "chapter": "Amendment Ordinance",
+      "heading_en": "Amendment of section 2 of Ordinance 25 of 2025",
+      "heading_bn": "২০২৫ সনের ২৫ নং অধ্যাদেশের ধারা ২ এর সংশোধন",
+      "dataset_language": "en",
+      "source": {
+        "gazette_file": "sources/gazettes/07_2025-10-22_Cyber_Security_Amendment_Ord_2025_Ord54.pdf",
+        "source_language": "bn",
+        "enactment_date": "2025-10-22",
+        "pdf_pages": "2",
+        "gazette_pages": "10842",
+        "source_text_sha256": "fd2729ae6f3b732fd58f71a20b94a838c89bb26f5efe2e020a3f03a0d6b68f93"
+      },
+      "source_text_bn": "২। ২০২৫ সনের ২৫ নং অধ্যাদেশের ধারা ২ এর সংশোধন।—সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ (২০২৫ সনের ২৫ নং অধ্যাদেশ), অতঃপর উক্ত অধ্যাদেশ বলিয়া উল্লিখিত, এর ধারা ২ এর—\n(ক) দফা (ল) এ উল্লিখিত “টুলের এক্সেস” শব্দগুলির পর “বুঝাইবে” শব্দটি সংযোজিত হইবে; এবং\n(খ) দফা (শ) এ উল্লিখিত “কর্মকান্ড সংঘটিত হয়;” শব্দগুলি ও সেমিকোলনের পরিবর্তে “কর্মকান্ড সংঘটিত হয়) এবং” শব্দগুলি ও বন্ধনী প্রতিস্থাপিত হইবে।",
+      "text_en": "2. Amendment of section 2 of Ordinance No. 25 of 2025.—In section 2 of the Cyber Security Ordinance, 2025 (Ordinance No. 25 of 2025), hereinafter referred to as the said Ordinance—\n(a) in clause (la), after the words \"access to a tool\", the word \"shall mean\" shall be added; and\n(b) in clause (sha), for the words and semicolon \"activity occurs;\", the words and parenthesis \"activity occurs) and\" shall be substituted.",
+      "english_text_status": "faithful_translation_from_bn_gazette_pending_legal_review"
+    },
+    {
+      "seq": 3,
+      "provision_id": "CSO_AMEND_2025_S3",
+      "act_id": "CSO_AMEND_2025",
+      "act_name": "Cyber Security (Amendment) Ordinance, 2025",
+      "act_number": "Ordinance 54 of 2025",
+      "section_number": 3,
+      "chapter": "Amendment Ordinance",
+      "heading_en": "Amendment of section 50 of Ordinance 25 of 2025",
+      "heading_bn": "২০২৫ সনের ২৫ নং অধ্যাদেশের ধারা ৫০ এর সংশোধন",
+      "dataset_language": "en",
+      "source": {
+        "gazette_file": "sources/gazettes/07_2025-10-22_Cyber_Security_Amendment_Ord_2025_Ord54.pdf",
+        "source_language": "bn",
+        "enactment_date": "2025-10-22",
+        "pdf_pages": "2",
+        "gazette_pages": "10842",
+        "source_text_sha256": "13fa3714d1ac988e4ca68b68895e63f60772e6d4839ca4bed77f58e6f9ae7fb6"
+      },
+      "source_text_bn": "৩। ২০২৫ সনের ২৫ নং অধ্যাদেশের ধারা ৫০ এর সংশোধন।—উক্ত অধ্যাদেশের ধারা ৫০ এর—\n(ক) উপ-ধারা (১) এ উল্লিখিত “(২০২৩ সনের ৩৮ নং আইন)” সংখ্যাগুলি, শব্দগুলি ও বন্ধনীর পরিবর্তে “(২০২৩ সনের ৩৯ নং আইন)” সংখ্যাগুলি, শব্দগুলি ও বন্ধনী প্রতিস্থাপিত হইবে; এবং\n(খ) উপ-ধারা (৪) এর পর নিম্নরূপ নূতন উপ-ধারা (৪ক) সন্নিবেশিত হইবে, যথা:—\n“(৪ক) উক্ত আইন দ্বারা রহিতকৃত ডিজিটাল নিরাপত্তা আইন, ২০১৮ (২০১৮ সনের ৪৬ নং আইন) এর ২১, ২৪, ২৫, ২৬, ২৭, ২৮, ২৯, ৩১ ধারাসমূহে বর্ণিত অপরাধ সংঘটন ও সহায়তার অপরাধে কোনো আদালত বা ট্রাইব্যুনালে নিষ্পন্নাধীন কোনো মামলা বা অন্যান্য কার্যধারা অথবা কোনো পুলিশ অফিসার বা অন্য কোনো কর্তৃপক্ষের নিকট তদন্তাধীন মামলা বা কার্যক্রম বাতিল হইবে এবং উহাদের বিষয়ে আর কোনো কার্যক্রম গ্রহণ করা যাইবে না এবং উক্ত ধারাসমূহের অধীন কোনো আদালত বা ট্রাইব্যুনাল কর্তৃক প্রদত্ত দণ্ড ও জরিমানা বাতিল বলিয়া গণ্য হইবে।”।",
+      "text_en": "3. Amendment of section 50 of Ordinance No. 25 of 2025.—In section 50 of the said Ordinance—\n(a) in sub-section (1), for the figures, words and parentheses \"(Act No. 38 of 2023)\", the figures, words and parentheses \"(Act No. 39 of 2023)\" shall be substituted; and\n(b) after sub-section (4), the following new sub-section (4a) shall be inserted, namely—\n\"(4a) Any case or other proceeding pending before any court or tribunal, or any case or action under investigation before any police officer or any other authority, for the offence of committing or abetting the offences described in sections 21, 24, 25, 26, 27, 28, 29, and 31 of the Digital Security Act, 2018 (Act No. 46 of 2018), repealed by the said Act, shall be cancelled and no further action shall be taken in respect thereof, and any sentence and fine imposed by any court or tribunal under the said sections shall be deemed to be cancelled.\".",
+      "english_text_status": "faithful_translation_from_bn_gazette_pending_legal_review"
+    }
+  ]
+}

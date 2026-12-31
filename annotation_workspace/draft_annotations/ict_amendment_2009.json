@@ -1,0 +1,88 @@
+[
+  {
+    "provision_id": "ICT_AMEND_2009_S1",
+    "act_id": "ICT_AMEND_2009",
+    "section_number": 1,
+    "rule_seq": 1,
+    "heading_en": "Short title and commencement",
+    "text_en": "1. Short title and commencement.—(1) This Act shall be called the Information and Communication Technology (Amendment) Act, 2009.\n(2) This Act shall be deemed to have come into force on 8 October 2006.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Information and Communication Technology (Amendment) Act, 2009",
+        "action": "cite short title and establish retrospective commencement date",
+        "object": "this Act",
+        "jurisdiction": "whole of Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(1) This Act shall be called the Information and Communication Technology (Amendment) Act, 2009. (2) This Act shall be deemed to have come into force on 8 October 2006."
+      },
+      "4_validity": {
+        "effective_from": "2006-10-08",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and published on 2009-07-09, but retrospectively deemed to have come into force on 2006-10-08 per sub-section (2). Not repealed in the 9-Act corpus."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2009_S2",
+    "act_id": "ICT_AMEND_2009",
+    "section_number": 2,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 18 of the Information and Communication Technology Act, 2006",
+    "text_en": "2. Amendment of section 18 of the Information and Communication Technology Act, 2006.—For the marginal note and sub-section (1) of section 18 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006), the following marginal note and sub-section (1) shall be substituted, namely—\n\n\"Controller and other officers, etc.—(1) For the purposes of this Act, the Government shall, until rules are made, by notification in the Official Gazette and, in addition optionally, in the electronic Gazette, subject to conditions specified in the notification, appoint one Controller and the necessary number of Deputy Controllers and Assistant Controllers:\n\nProvided that the duration of such notification shall not exceed one year from the date of issuance of the notification.\".",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Government",
+        "action": "substitute marginal note and s. 18(1) to appoint one Controller and necessary Deputy/Assistant Controllers by Gazette notification",
+        "object": "section 18 (marginal note and sub-section (1)) of ICT Act 2006 (Act No. 39 of 2006)",
+        "jurisdiction": "whole of Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "until rules are made; subject to conditions specified in the notification; Provided that the duration of such notification shall not exceed one year from the date of issuance of the notification."
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the following marginal note and sub-section (1) shall be substituted ... the Government shall, until rules are made, by notification in the Official Gazette ... appoint one Controller and the necessary number of Deputy Controllers and Assistant Controllers"
+      },
+      "4_validity": {
+        "effective_from": "2006-10-08",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and published on 2009-07-09; retrospectively deemed effective from 2006-10-08 per s. 1(2). Not repealed in the 9-Act corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "ICT2006_S18",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "For the marginal note and sub-section (1) of section 18 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006), the following marginal note and sub-section (1) shall be substituted"
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Contains an embedded proviso ('shall not exceed one year from the date of issuance of the notification'). Reviewers may split that proviso into a separate rule_seq=2 PROHIBITION entry."
+    }
+  }
+]

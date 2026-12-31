@@ -1,0 +1,298 @@
+[
+  {
+    "provision_id": "DSA2018_S1",
+    "act_id": "DSA2018",
+    "section_number": 1,
+    "rule_seq": 1,
+    "heading_en": "Short title and commencement",
+    "text_en": "1. Short title and commencement.—(1) This Act may be called the Digital Security Act, 2018.\n(2) It shall come into force at once.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Digital Security Act, 2018",
+        "action": "cite short title and commence",
+        "object": "this Act",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(1) This Act may be called the Digital Security Act, 2018. (2) It shall come into force at once."
+      },
+      "4_validity": {
+        "effective_from": "2018-10-08",
+        "effective_to": "2023-09-18",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2018-10-08. Repealed as a whole Act on 2023-09-18 by CSA 2023, s. 59(1), subject to pending-case savings under CSA 2023, s. 59(2)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2023_S59",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Digital Security Act, 2018 (Act No. 46 of 2018), hereinafter referred to as the said Act, is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "DSA2018_S2",
+    "act_id": "DSA2018",
+    "section_number": 2,
+    "rule_seq": 1,
+    "heading_en": "Definitions",
+    "text_en": "2. Definitions.—(1) In this Act, unless there is anything repugnant in the subject or context—(a) “Appellate Tribunal” means the Cyber Appellate Tribunal constituted under section 82 of the Information and Communication Technology Act, 2006 (Act No. XXXIX of 2006);\n(b) “data storage” means information, knowledge, event, basic concept or guideline presented as text, image, audio or video format which—(i) is being or has been processed by any computer or computer system or computer network in a formal way; and\n(ii) has been processed for use in any computer or computer system or computer network;\n(c) “Agency” means the Digital Security Agency established under section 5 of this Act;\n(d) “Computer Emergency Response Team” means the National Computer Emergency Response Team or Computer Emergency Response Team formed under section 9;\n(e) “computer system” means a process interconnected with one or more computers or digital devices capable of collecting, sending and storing information singly or being connected with each other;\n(f) “Council” means the National Digital Security Council constituted under section 12;\n(g) “critical information infrastructure” means any external or virtual information infrastructure declared by the Government that controls, processes, circulates or preserves any information-data or electronic information and, if damaged or critically affected, may adversely affect—(i) public safety or financial security or public health,\n(ii) national security or national integrity or sovereignty;\n(h) “Tribunal” means the Cyber Tribunal constituted under section 68 of the Information and Communication Technology Act, 2006 (Act No. XXXIX of 2006);\n(i) “digital” means a working method based on double digit (0 and 1/binary) or digit, and, for carrying out the purposes of this Act, also includes electrical, digital, magnetic, optional, biometric, electrochemical, electromechanical, wireless or electro-magnetic technology;\n(j) “digital device” means any electronic, digital, magnetic, optical, or information processing device or system which performs logical, mathematical and memory functions by using electronic, digital, magnetic or optical impulse, and is connected with any digital or computer device system or computer network, and also includes all kinds of input, output, processing, accumulation, digital device software or communication facilities;\n(k) “digital security” means the security of any digital device or digital system;\n(l) “digital forensic lab” means the digital forensic lab established under section 10;\n(m) “police officer” means a police officer not below the rank of a Sub-Inspector;\n(n) “programme” means instructions expressed in the form of sound, signal, graph, or in any other form produced with the help of a machine in a readable medium through which any special function can be executed or be made tangibly productive by using digital device;\n(o) “Criminal Procedure” means the Code of Criminal Procedure, 1898 (Act V of 1898);\n(p) “person” means any person or institution, company, partnership business, farm or any other organization, or in case of the digital device, its controller, and also includes any entity created by law or any artificial legal entity;\n(q) “illegal access” means to access into any computer or digital device or digital network or digital information system, without permission of the concerned person or authority or in violation of the conditions of such permission, or by means of such access, to make interruption in exchanging any data-information of such information system, or to suspend or prevent or stop the process of exchanging data-information, or to change or insert or add or deduct the data-information, or to collect any data-information by means of a digital device;\n(r) “Director General” means the Director General of the Agency;\n(s) “defamation” means defamation as defined under section 499 of the Penal Code (Act XLV of 1860);\n(t) “malware” means such kind of computer or digital instruction, data-information, programme or apps which—(i) changes, distorts, destructs, damages or affects any activity done by digital device or computer, or creates adverse effect on performing activity of it; or\n(ii) being connected with any other computer or digital device, becomes auto-active while activating any programme, data-information or instruction of the computer or digital device, doing any function, and by means of which causes harmful changes or incident in the computer or digital device;\n(iii) creates opportunity of stealing information from a digital device or automatic access to it;\n(u) “spirit of liberation war” means the high ideals of nationalism, socialism, democracy and secularism which inspired our heroic people to dedicate themselves to, and our brave martyrs to sacrifice their lives in, the national liberation struggle; and\n(v) “service provider” means—(i) any person who enables any user to communicate through computer or digital process; or\n(ii) any person, entity or institution who or which processes or preserves computer data in favour of the service or the user of the service.\n(2) The words and expressions used in this Act but not defined shall have the same meaning as are used in the Information and Communication Technology Act, 2006.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "provisions and interpretation of the Digital Security Act, 2018",
+        "action": "define statutory terms used in the Act and incorporate undefined terms from ICT Act 2006 (sub-s. (2))",
+        "object": "defined terms under s. 2(1)(a) through end of sub-s. (1) and cross-referenced terms in ICT Act 2006",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "unless there is anything repugnant in the subject or context"
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "2. Definitions.—(1) In this Act, unless there is anything repugnant in the subject or context—(a) “Appellate Tribunal” means... (2) The words and expressions used in this Act but not defined shall have the same meaning as are used in the Information and Communication Technology Act, 2006."
+      },
+      "4_validity": {
+        "effective_from": "2018-10-08",
+        "effective_to": "2023-09-18",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2018-10-08. Repealed as a whole Act on 2023-09-18 by CSA 2023, s. 59(1), subject to pending-case savings under CSA 2023, s. 59(2)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2023_S59",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Digital Security Act, 2018 (Act No. 46 of 2018), hereinafter referred to as the said Act, is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "DSA2018_S3",
+    "act_id": "DSA2018",
+    "section_number": 3,
+    "rule_seq": 1,
+    "heading_en": "Application of the Act",
+    "text_en": "3. Application of the Act.—If any provision of any other law is inconsistent with any provision of this Act, the provision of this Act shall apply to the extent inconsistent with the provision of that any other Act:\nProvided that the provisions of the Right to Information Act, 2009 (Act No.\nXX of 2009) shall be applicable to a matter related to right to information.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the provisions of the Digital Security Act, 2018",
+        "action": "apply over inconsistent provisions of any other law, subject to the Right to Information Act, 2009 carve-out",
+        "object": "inconsistent provisions of any other law / matters related to right to information",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "If any provision of any other law is inconsistent with any provision of this Act; Provided that the provisions of the Right to Information Act, 2009 (Act No. XX of 2009) shall be applicable to a matter related to right to information."
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the provision of this Act shall apply to the extent inconsistent with the provision of that any other Act: Provided that the provisions of the Right to Information Act, 2009 (Act No. XX of 2009) shall be applicable to a matter related to right to information."
+      },
+      "4_validity": {
+        "effective_from": "2018-10-08",
+        "effective_to": "2023-09-18",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2018-10-08. Repealed as a whole Act on 2023-09-18 by CSA 2023, s. 59(1), subject to pending-case savings under CSA 2023, s. 59(2)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2023_S59",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Digital Security Act, 2018 (Act No. 46 of 2018), hereinafter referred to as the said Act, is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Override meta-rule with an explicit Right to Information Act 2009 proviso: reviewers should confirm OBLIGATION vs. NO_EXPLICIT_NORM and whether the proviso should be split into rule_seq=2."
+    }
+  },
+  {
+    "provision_id": "DSA2018_S4",
+    "act_id": "DSA2018",
+    "section_number": 4,
+    "rule_seq": 1,
+    "heading_en": "Extra territorial application of the Act",
+    "text_en": "4. Extra territorial application of the Act.—(1) If any person commits any offence under this Act beyond Bangladesh which would be punishable under this Act if committed in Bangladesh, the provisions of this Act shall be applicable in such manner as if he had committed such offence in Bangladesh.\n(2) If any person commits any offence within Bangladesh under this Act from outside of Bangladesh using any computer, computer system, or computer network situated in Bangladesh, the provisions of this Act shall be applicable to the person in such manner as if the whole process of the offence had been committed in Bangladesh.\n(3) If any person commits any offence beyond Bangladesh under this Act from inside of Bangladesh, the provisions of this Act shall be applicable in such manner as if the whole process of the offence had been committed in Bangladesh.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "any person",
+        "action": "commit an offence under this Act beyond or across the territorial boundary of Bangladesh",
+        "object": "this Act / computer, computer system, or computer network situated in Bangladesh (sub-s. (2))",
+        "jurisdiction": "extraterritorial — treated as committed in Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "(1) If any person commits any offence under this Act beyond Bangladesh which would be punishable under this Act if committed in Bangladesh; (2) If any person commits any offence within Bangladesh under this Act from outside of Bangladesh using any computer, computer system, or computer network situated in Bangladesh; (3) If any person commits any offence beyond Bangladesh under this Act from inside of Bangladesh"
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the provisions of this Act shall be applicable in such manner as if he had committed such offence in Bangladesh. ... the provisions of this Act shall be applicable to the person in such manner as if the whole process of the offence had been committed in Bangladesh."
+      },
+      "4_validity": {
+        "effective_from": "2018-10-08",
+        "effective_to": "2023-09-18",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2018-10-08. Repealed as a whole Act on 2023-09-18 by CSA 2023, s. 59(1), subject to pending-case savings under CSA 2023, s. 59(2)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2023_S59",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Digital Security Act, 2018 (Act No. 46 of 2018), hereinafter referred to as the said Act, is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Jurisdictional/deeming rule: reviewers should confirm OBLIGATION vs. NO_EXPLICIT_NORM, and whether sub-sections (1)–(3) should remain grouped or be split into rule_seq 1–3."
+    }
+  },
+  {
+    "provision_id": "DSA2018_S5",
+    "act_id": "DSA2018",
+    "section_number": 5,
+    "rule_seq": 1,
+    "heading_en": "Establishment of Agency, Office, etc",
+    "text_en": "5. Establishment of Agency, Office, etc.—(1) For carrying out the purposes of this Act, the Government shall, by notification in the official Gazette, establish an Agency to be called the Digital Security Agency consisting of 1 (one) Director General and 2 (two) Directors.\n(2) The head office of the Agency shall be in Dhaka, but the Government may, if necessary, set up its branch offices at any place in the country outside of Dhaka.\n(3) The powers, responsibilities and functions of the Agency shall be prescribed by rules.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Government",
+        "action": "establish the Digital Security Agency (with 1 DG and 2 Directors), locate its head office in Dhaka, and prescribe its powers/functions by rules",
+        "object": "Digital Security Agency",
+        "jurisdiction": "Bangladesh (head office in Dhaka)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "the Government shall, by notification in the official Gazette, establish an Agency to be called the Digital Security Agency ... The head office of the Agency shall be in Dhaka ... The powers, responsibilities and functions of the Agency shall be prescribed by rules."
+      },
+      "4_validity": {
+        "effective_from": "2018-10-08",
+        "effective_to": "2023-09-18",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2018-10-08. DSA 2018 was repealed as a whole Act on 2023-09-18 by CSA 2023, s. 59(1), with institutional continuity savings for the Digital Security Agency's assets, liabilities, and personnel under CSA 2023, s. 59(4)(a) and (c)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2023_S59",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Digital Security Act, 2018 (Act No. 46 of 2018), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2023_S59",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "all movable and immovable properties, documents, and liabilities, if any, of the Digital Security Agency constituted thereunder shall vest in the National Cyber Security Agency"
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "DSA2018_S5",
+    "act_id": "DSA2018",
+    "section_number": 5,
+    "rule_seq": 2,
+    "heading_en": "Establishment of Agency, Office, etc",
+    "text_en": "5. Establishment of Agency, Office, etc.—(1) For carrying out the purposes of this Act, the Government shall, by notification in the official Gazette, establish an Agency to be called the Digital Security Agency consisting of 1 (one) Director General and 2 (two) Directors.\n(2) The head office of the Agency shall be in Dhaka, but the Government may, if necessary, set up its branch offices at any place in the country outside of Dhaka.\n(3) The powers, responsibilities and functions of the Agency shall be prescribed by rules.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Government",
+        "action": "set up branch offices of the Agency",
+        "object": "branch offices of the Digital Security Agency",
+        "jurisdiction": "any place in Bangladesh outside Dhaka"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "if necessary"
+      },
+      "3_deontic": {
+        "deontic_modality": "PERMISSION",
+        "evidence_quote_en": "the Government may, if necessary, set up its branch offices at any place in the country outside of Dhaka."
+      },
+      "4_validity": {
+        "effective_from": "2018-10-08",
+        "effective_to": "2023-09-18",
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2018-10-08. Repealed as a whole Act on 2023-09-18 by CSA 2023, s. 59(1), with institutional continuity savings under CSA 2023, s. 59(4)(a) and (c)."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": "CSA2023_S59",
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Digital Security Act, 2018 (Act No. 46 of 2018), hereinafter referred to as the said Act, is hereby repealed."
+        },
+        {
+          "relation": "SAVES",
+          "related_provision_id": "CSA2023_S59",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "all movable and immovable properties, documents, and liabilities, if any, of the Digital Security Agency constituted thereunder shall vest in the National Cyber Security Agency"
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  }
+]

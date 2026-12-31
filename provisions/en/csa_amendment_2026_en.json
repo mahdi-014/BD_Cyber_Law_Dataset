@@ -1,0 +1,62 @@
+{
+  "act_id": "CSA_AMEND_2026",
+  "act_name": "Cyber Security (Amendment) Act, 2026",
+  "act_number": "Act 99 of 2026",
+  "enactment_date": "2026-07-01",
+  "gazette_file": "sources/gazettes/09_2026-07-01_Cyber_Security_Amendment_2026_Act99.pdf",
+  "dataset_language": "en",
+  "primary_source_language": "bn",
+  "legal_precedence_note": "Under Bangladeshi statutory interpretation, the original Bengali Gazette text (preserved untouched in provisions/original/) prevails in the event of any conflict with an English translation.",
+  "generated_on": "2026-12-31",
+  "total_provisions": 2,
+  "provisions": [
+    {
+      "global_seq": 331,
+      "act_seq": 1,
+      "provision_id": "CSA_AMEND_2026_S1",
+      "act_id": "CSA_AMEND_2026",
+      "act_name": "Cyber Security (Amendment) Act, 2026",
+      "act_number": "Act 99 of 2026",
+      "section_number": 1,
+      "chapter": "Amendment Act",
+      "heading_en": "Short title and commencement",
+      "dataset_language": "en",
+      "primary_source_language": "bn",
+      "source": {
+        "gazette_file": "sources/gazettes/09_2026-07-01_Cyber_Security_Amendment_2026_Act99.pdf",
+        "enactment_date": "2026-07-01",
+        "pdf_pages": "1",
+        "gazette_pages": "20495",
+        "source_text_sha256": "37a56f9ace89cb71607d859e47ac229fa08b1094cee86421328785f67f2949d5"
+      },
+      "text_en": "1. Short title and commencement.—(1) This Act shall be called the Cyber Security (Amendment) Act, 2026.\n(2) It shall come into force immediately.",
+      "en_word_count": 23,
+      "english_text_status": "faithful_translation_from_bn_gazette_pending_legal_review",
+      "translation_source": "Faithful English translation from verified official Bengali Gazette (sources/gazettes/09_2026-07-01_Cyber_Security_Amendment_2026_Act99.pdf); no government-gazetted Authentic English Text verified for this statute in workspace."
+    },
+    {
+      "global_seq": 332,
+      "act_seq": 2,
+      "provision_id": "CSA_AMEND_2026_S2",
+      "act_id": "CSA_AMEND_2026",
+      "act_name": "Cyber Security (Amendment) Act, 2026",
+      "act_number": "Act 99 of 2026",
+      "section_number": 2,
+      "chapter": "Amendment Act",
+      "heading_en": "Omission of section 20 of Act 81 of 2026",
+      "dataset_language": "en",
+      "primary_source_language": "bn",
+      "source": {
+        "gazette_file": "sources/gazettes/09_2026-07-01_Cyber_Security_Amendment_2026_Act99.pdf",
+        "enactment_date": "2026-07-01",
+        "pdf_pages": "1",
+        "gazette_pages": "20495",
+        "source_text_sha256": "9f52c09a435f6d72b93c78b4f9ce0f34c1faa80aa2acc723077147500f4c10f4"
+      },
+      "text_en": "2. Omission of section 20 of Act No. 81 of 2026.—Section 20 of the Cyber Security Act, 2026 (Act No. 81 of 2026) shall be omitted.",
+      "en_word_count": 26,
+      "english_text_status": "faithful_translation_from_bn_gazette_pending_legal_review",
+      "translation_source": "Faithful English translation from verified official Bengali Gazette (sources/gazettes/09_2026-07-01_Cyber_Security_Amendment_2026_Act99.pdf); no government-gazetted Authentic English Text verified for this statute in workspace."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "act_id": "ICT_AMEND_2009",
+  "act_name": "Information and Communication Technology (Amendment) Act, 2009",
+  "act_number": "Act 41 of 2009",
+  "enactment_date": "2009-07-09",
+  "gazette_file": "sources/gazettes/02_2009-07-09_ICT_Amendment_2009_Act41.pdf",
+  "dataset_language": "en",
+  "primary_source_language": "bn",
+  "generated_on": "2026-12-29",
+  "policy": "Complete raw original enacted Gazette text only. No versions, amendments, repeals, or annotations mixed in.",
+  "total_provisions": 2,
+  "provisions": [
+    {
+      "seq": 1,
+      "provision_id": "ICT_AMEND_2009_S1",
+      "act_id": "ICT_AMEND_2009",
+      "act_name": "Information and Communication Technology (Amendment) Act, 2009",
+      "act_number": "Act 41 of 2009",
+      "section_number": 1,
+      "chapter": "Amendment Act",
+      "heading_en": "Short title and commencement",
+      "heading_bn": "সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+      "dataset_language": "en",
+      "source": {
+        "gazette_file": "sources/gazettes/02_2009-07-09_ICT_Amendment_2009_Act41.pdf",
+        "source_language": "bn",
+        "enactment_date": "2009-07-09",
+        "pdf_pages": "1",
+        "gazette_pages": "5515",
+        "source_text_sha256": "d587e339bd4b5d3f1547d772fa3d14a15263802017abd8b9dc0e46789470d196"
+      },
+      "source_text_bn": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন।—(১) এই আইন তথ্য ও যোগাযোগ প্রযুক্তি (সংশোধন) আইন, ২০০৯ নামে অভিহিত হইবে।\n(২) এই আইন ৮ অক্টোবর ২০০৬ তারিখে কার্যকর হইয়াছে বলিয়া গণ্য হইবে।",
+      "text_en": "1. Short title and commencement.—(1) This Act shall be called the Information and Communication Technology (Amendment) Act, 2009.\n(2) This Act shall be deemed to have come into force on 8 October 2006.",
+      "english_text_status": "faithful_translation_from_bn_gazette_pending_legal_review"
+    },
+    {
+      "seq": 2,
+      "provision_id": "ICT_AMEND_2009_S2",
+      "act_id": "ICT_AMEND_2009",
+      "act_name": "Information and Communication Technology (Amendment) Act, 2009",
+      "act_number": "Act 41 of 2009",
+      "section_number": 2,
+      "chapter": "Amendment Act",
+      "heading_en": "Amendment of section 18 of the Information and Communication Technology Act, 2006",
+      "heading_bn": "তথ্য ও যোগাযোগ প্রযুক্তি আইন, ২০০৬ এর ধারা ১৮ এর সংশোধন",
+      "dataset_language": "en",
+      "source": {
+        "gazette_file": "sources/gazettes/02_2009-07-09_ICT_Amendment_2009_Act41.pdf",
+        "source_language": "bn",
+        "enactment_date": "2009-07-09",
+        "pdf_pages": "2",
+        "gazette_pages": "5516",
+        "source_text_sha256": "4b0200fca2815d43323a6e7d9a78f2722df9c63af2d53b3ab49e1c893b2daa2d"
+      },
+      "source_text_bn": "২। তথ্য ও যোগাযোগ প্রযুক্তি আইন, ২০০৬ এর ধারা ১৮ এর সংশোধন।—তথ্য ও যোগাযোগ প্রযুক্তি আইন, ২০০৬ (২০০৬ সনের ৩৯ নং আইন) এর ধারা ১৮ এর উপান্তটীকা এবং উপ-ধারা (১) এর পরিবর্তে নিম্নরূপ উপান্তটীকা এবং উপ-ধারা (১) প্রতিস্থাপিত হইবে, যথাঃ—\n\n“নিয়ন্ত্রক ও অন্যান্য কর্মকর্তা, ইত্যাদি।—(১) এই আইনের উদ্দেশ্য পূরণকল্পে, সরকার, বিধি প্রণীত না হওয়া পর্যন্ত, সরকারী গেজেটে এবং তদতিরিক্ত ঐচ্ছিকভাবে ইলেকট্রনিক গেজেটে প্রজ্ঞাপন দ্বারা, প্রজ্ঞাপনে নির্ধারিত শর্ত সাপেক্ষে, একজন নিয়ন্ত্রক এবং প্রয়োজনীয় সংখ্যক উপ-নিয়ন্ত্রক ও সহকারী নিয়ন্ত্রক নিয়োগ করিবেঃ\n\nতবে শর্ত থাকে যে, উক্তরূপ প্রজ্ঞাপনের মেয়াদ প্রজ্ঞাপন জারীর তারিখ হইতে এক বৎসরের অধিক হইবে না।”।",
+      "text_en": "2. Amendment of section 18 of the Information and Communication Technology Act, 2006.—For the marginal note and sub-section (1) of section 18 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006), the following marginal note and sub-section (1) shall be substituted, namely—\n\n\"Controller and other officers, etc.—(1) For the purposes of this Act, the Government shall, until rules are made, by notification in the Official Gazette and, in addition optionally, in the electronic Gazette, subject to conditions specified in the notification, appoint one Controller and the necessary number of Deputy Controllers and Assistant Controllers:\n\nProvided that the duration of such notification shall not exceed one year from the date of issuance of the notification.\".",
+      "english_text_status": "faithful_translation_from_bn_gazette_pending_legal_review"
+    }
+  ]
+}

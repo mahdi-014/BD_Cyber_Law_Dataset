@@ -1,0 +1,236 @@
+[
+  {
+    "provision_id": "ICT2006_S1",
+    "act_id": "ICT2006",
+    "section_number": 1,
+    "rule_seq": 1,
+    "heading_en": "Short title, application, and commencement",
+    "text_en": "1. Short title, application, and commencement.—(1) This Act shall be called the Information and Communication Technology Act, 2006.\n(2) It shall apply to the whole of Bangladesh.\n(3) It shall come into force immediately.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Information and Communication Technology Act, 2006",
+        "action": "cite short title, establish territorial application, and commence",
+        "object": "this Act",
+        "jurisdiction": "whole of Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(1) This Act shall be called the Information and Communication Technology Act, 2006. (2) It shall apply to the whole of Bangladesh. (3) It shall come into force immediately."
+      },
+      "4_validity": {
+        "effective_from": "2006-10-08",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced immediately on 2006-10-08. ICT Act 2006 was not repealed as a whole Act (only ss. 54, 55, 56, 57, and 66 were repealed/omitted by DSA 2018, s. 61(1)); s. 1 remains in force in our corpus."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "ICT2006_S2",
+    "act_id": "ICT2006",
+    "section_number": 2,
+    "rule_seq": 1,
+    "heading_en": "Definitions",
+    "text_en": "2. Definitions.—Unless there is anything repugnant in the subject or context, in this Act—\n(1) \"electronic signature\" means any data in electronic form, which—\n(a) is directly or logically connected with other electronic data; and\n(b) the authentication of which electronic signature is completed upon fulfilling the following conditions—\n  (i) it is uniquely linked to the signatory;\n  (ii) it is capable of identifying the signatory;\n  (iii) it is created using secure means over which the signatory maintains control; and\n  (iv) it is linked to the attached data in such a manner that any subsequent alteration to that data is detectable.\n(2) \"Electronic Signature Certificate\" means a certificate issued under section 36;\n(3) \"electronic\" means technology having electrical, digital, magnetic, wireless, optical, electromagnetic, or comparable capabilities;\n(4) \"electronic data interchange\" means the transfer of data electronically from one computer to another following an agreed standard for structuring information;\n(5) \"electronic form\", with reference to information, means any information stored or generated, received, or transmitted by means of any media, magnetic, optical, computer memory, microfilm, computer-generated microfiche, or any other similar device or technique;\n(6) \"electronic Gazette\" means the Official Gazette published in electronic form in addition to the Official Gazette printed and published by the Government;\n(7) \"electronic record\" means any data, record, or image or likeness or sound generated from data, stored, received, or sent in any electronic form, microfilm, or computer-generated microfiche;\n(8) \"internet\" means an international computer network through which users of computers, cellular phones, or other electronic systems are able to communicate and exchange information with one another worldwide and view information presented on websites;\n(9) \"electronic mail\" means any mail prepared electronically and sent or received over the internet, together with any documents related thereto;\n(10) \"data\" means information, knowledge, facts, concepts, or instructions prepared in a formalized manner, which has been, is being, or will be processed in a computer system or computer network in any form or format, including computer printouts, magnetic or optical storage media, punch cards, and punch tapes, or which is stored internally in computer memory;\n(11) \"data message\" means information prepared, sent, received, or stored by electronic data interchange, electronic mail, telegram, telex, fax, telecopy, Short Message Service (SMS), or any similar electronic or optical method;\n(12) \"website\" means documents and information stored on computers and web servers which a user may browse or view via the internet;\n(13) \"computer\" means any electronic, magnetic, optical, or high-speed data processing device or system which performs logical, arithmetic, and memory functions by manipulating electronic, magnetic, or optical impulses, and is connected to any computer system or computer network, and includes all input, output, processing, storage, computer software, or communication facilities;\n(14) \"computer network\" means an interconnection through satellite, microwave, terrestrial line, wireless device, wide area network, local area network, infrared, Wi-Fi, Bluetooth, or any other communication medium or terminal equipment, or a complex of two or more interconnected computers, establishing connection between two or more computers or electronic devices whether or not the interconnection is continuously maintained;\n(15) \"subscriber\" means a person in whose name an Electronic Signature Certificate is issued;\n(16) \"Chairman\" means the Chairman of the Cyber Appellate Tribunal appointed under section 82;\n(17) \"Code of Civil Procedure\" means the Code of Civil Procedure, 1908 (Act V of 1908);\n(18) \"Penal Code\" means the Penal Code, 1860 (Act XLV of 1860);\n(19) \"prescribed\" means prescribed by rules;\n(20) \"secure signature creation device or technique\" means a signature creation device or technique satisfying the conditions laid down in section 17;\n(21) \"Controller\" or \"Deputy Controller\" or \"Assistant Controller\" means the Controller, Deputy Controller, or Assistant Controller appointed under section 18(1);\n(22) \"addressee\", in respect of a data message, means the person intended by the originator to receive the data message, but does not include any person acting as an intermediary for the data message;\n(23) \"authentication\" means any process used to identify a signatory or verify the integrity/accuracy of a data message;\n(24) \"originator\", in respect of a data message, means the person who sends a data message or prepares it prior to storage, but does not include a person acting as an intermediary for the data message;\n(25) \"regulations\" means regulations made under this Act;\n(26) \"Code of Criminal Procedure\" means the Code of Criminal Procedure, 1898 (Act V of 1898);\n(27) \"person\" includes a natural individual, partnership firm, association, company, statutory body, and cooperative society;\n(28) \"Judge\" means the Judge of the Cyber Tribunal established under section 68;\n(29) \"rules\" means rules made under this Act;\n(30) \"intermediary\", with respect to any specific data message, means any person who on behalf of another person sends, receives, forwards, or stores that data message or provides any other service with respect to that message;\n(31) \"licence\" means a licence granted under section 22;\n(32) \"certification service provider\" means a person who issues certificates or provides any other service related to electronic signatures;\n(33) \"Certifying Authority\" means a person or authority licensed under section 22 read with section 18 to issue Electronic Signature Certificates;\n(34) \"certification practice statement\" means the statement of certification practices and procedures prescribed by regulations in which the practices and procedures for issuing Electronic Signature Certificates are recorded;\n(35) \"Member\" means a Member of the Cyber Appellate Tribunal established under section 82;\n(36) \"signatory\" means a person who creates a signature using a signature creation device or technique;\n(37) \"signature verification device\" means software or hardware used in verifying a signature;\n(38) \"signature creation device\" means software or hardware used in generating signature creation data;\n(39) \"Cyber Tribunal\" or \"Tribunal\" means a Cyber Tribunal established under section 68;\n(40) \"Cyber Appellate Tribunal\" means a Cyber Appellate Tribunal established under section 82.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "provisions and interpretation of the Information and Communication Technology Act, 2006",
+        "action": "define 40 statutory terms used in the Act",
+        "object": "defined terms (1) 'electronic signature' through (40) 'Cyber Appellate Tribunal'",
+        "jurisdiction": "whole of Bangladesh (per ICT Act 2006, s. 1(2))"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "Unless there is anything repugnant in the subject or context, in this Act—"
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "2. Definitions.—Unless there is anything repugnant in the subject or context, in this Act— (1) \"electronic signature\" means... ... (40) \"Cyber Appellate Tribunal\" means a Cyber Appellate Tribunal established under section 82."
+      },
+      "4_validity": {
+        "effective_from": "2006-10-08",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2006-10-08. No subsequent amendment, repeal, or omission of s. 2 appears in the 9-Act corpus; remains in force."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "ICT2006_S3",
+    "act_id": "ICT2006",
+    "section_number": 3,
+    "rule_seq": 1,
+    "heading_en": "Overriding effect of the Act",
+    "text_en": "3. Overriding effect of the Act.—Notwithstanding anything contained in any other law for the time being in force, the provisions of this Act shall have effect.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the provisions of the Information and Communication Technology Act, 2006",
+        "action": "take overriding effect",
+        "object": "any other law for the time being in force",
+        "jurisdiction": "whole of Bangladesh (per ICT Act 2006, s. 1(2))"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "Notwithstanding anything contained in any other law for the time being in force, the provisions of this Act shall have effect."
+      },
+      "4_validity": {
+        "effective_from": "2006-10-08",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2006-10-08. No subsequent amendment, repeal, or omission of s. 3 appears in the 9-Act corpus; remains in force."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Meta-rule (non-obstante override clause): reviewers should confirm (a) whether overriding-effect rules are labeled OBLIGATION or NO_EXPLICIT_NORM, and (b) whether 'Notwithstanding anything contained in any other law' should be treated as condition='no' or 'yes'."
+    }
+  },
+  {
+    "provision_id": "ICT2006_S4",
+    "act_id": "ICT2006",
+    "section_number": 4,
+    "rule_seq": 1,
+    "heading_en": "Extraterritorial application of the Act",
+    "text_en": "4. Extraterritorial application of the Act.—(1) If any person commits an offence under this Act outside Bangladesh which, if committed in Bangladesh, would be punishable under this Act, then this Act shall apply in such manner as if he had committed the offence in Bangladesh itself.\n(2) If any person, from outside Bangladesh, commits an offence under this Act inside Bangladesh with the help of any computer, computer system, or computer network located in Bangladesh, then the provisions of this Act shall apply against such person in such manner as if the entire process of the said offence had taken place in Bangladesh.\n(3) If any person, from inside Bangladesh, commits an offence under this Act outside Bangladesh, then the provisions of this Act shall apply against such person in such manner as if the entire process of the said offence had taken place in Bangladesh.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "any person",
+        "action": "commit an offence under this Act across or outside the territorial boundary of Bangladesh",
+        "object": "this Act / computer, computer system, or computer network located in Bangladesh (sub-s. (2))",
+        "jurisdiction": "extraterritorial — treated as committed inside Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "(1) If any person commits an offence under this Act outside Bangladesh which, if committed in Bangladesh, would be punishable under this Act; (2) If any person, from outside Bangladesh, commits an offence under this Act inside Bangladesh with the help of any computer, computer system, or computer network located in Bangladesh; (3) If any person, from inside Bangladesh, commits an offence under this Act outside Bangladesh"
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "then this Act shall apply in such manner as if he had committed the offence in Bangladesh itself. ... then the provisions of this Act shall apply against such person in such manner as if the entire process of the said offence had taken place in Bangladesh."
+      },
+      "4_validity": {
+        "effective_from": "2006-10-08",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2006-10-08. No subsequent amendment, repeal, or omission of s. 4 appears in the 9-Act corpus; remains in force."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Jurisdictional/deeming rule: reviewers should confirm whether 'shall apply as if committed in Bangladesh' is best labeled OBLIGATION or NO_EXPLICIT_NORM, and whether sub-sections (1), (2), and (3) should remain grouped or be split into rule_seq 1–3."
+    }
+  },
+  {
+    "provision_id": "ICT2006_S5",
+    "act_id": "ICT2006",
+    "section_number": 5,
+    "rule_seq": 1,
+    "heading_en": "Authentication of electronic records by electronic signature",
+    "text_en": "5. Authentication of electronic records by electronic signature.—(1) Subject to the provisions of sub-section (2), a subscriber may authenticate any electronic record by affixing his electronic signature.\n(2) The authentication of an electronic record shall be effected through a technology-neutral method or by using a recognized signature creation device or technique.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "a subscriber",
+        "action": "authenticate by affixing electronic signature",
+        "object": "any electronic record",
+        "jurisdiction": "whole of Bangladesh (per ICT Act 2006, s. 1(2))"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "Subject to the provisions of sub-section (2)"
+      },
+      "3_deontic": {
+        "deontic_modality": "PERMISSION",
+        "evidence_quote_en": "a subscriber may authenticate any electronic record by affixing his electronic signature."
+      },
+      "4_validity": {
+        "effective_from": "2006-10-08",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2006-10-08. No subsequent amendment, repeal, or omission of s. 5 appears in the 9-Act corpus; remains in force."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "ICT2006_S5",
+    "act_id": "ICT2006",
+    "section_number": 5,
+    "rule_seq": 2,
+    "heading_en": "Authentication of electronic records by electronic signature",
+    "text_en": "5. Authentication of electronic records by electronic signature.—(1) Subject to the provisions of sub-section (2), a subscriber may authenticate any electronic record by affixing his electronic signature.\n(2) The authentication of an electronic record shall be effected through a technology-neutral method or by using a recognized signature creation device or technique.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "person authenticating an electronic record (subscriber)",
+        "action": "effect authentication through a prescribed method or device",
+        "object": "an electronic record (using a technology-neutral method or recognized signature creation device or technique)",
+        "jurisdiction": "whole of Bangladesh (per ICT Act 2006, s. 1(2))"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "OBLIGATION",
+        "evidence_quote_en": "The authentication of an electronic record shall be effected through a technology-neutral method or by using a recognized signature creation device or technique."
+      },
+      "4_validity": {
+        "effective_from": "2006-10-08",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced on 2006-10-08. No subsequent amendment, repeal, or omission of s. 5 appears in the 9-Act corpus; remains in force."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  }
+]

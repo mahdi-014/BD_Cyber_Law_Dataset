@@ -1,0 +1,88 @@
+[
+  {
+    "provision_id": "CSA_AMEND_2026_S1",
+    "act_id": "CSA_AMEND_2026",
+    "section_number": 1,
+    "rule_seq": 1,
+    "heading_en": "Short title and commencement",
+    "text_en": "1. Short title and commencement.—(1) This Act shall be called the Cyber Security (Amendment) Act, 2026.\n(2) It shall come into force immediately.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Cyber Security (Amendment) Act, 2026",
+        "action": "cite short title and commence immediately",
+        "object": "this Act",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(1) This Act shall be called the Cyber Security (Amendment) Act, 2026.\n(2) It shall come into force immediately."
+      },
+      "4_validity": {
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Published and commenced immediately on 2026-07-01. No repeal in workspace."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "CSA_AMEND_2026_S2",
+    "act_id": "CSA_AMEND_2026",
+    "section_number": 2,
+    "rule_seq": 1,
+    "heading_en": "Omission of section 20 of Act 81 of 2026",
+    "text_en": "2. Omission of section 20 of Act No. 81 of 2026.—Section 20 of the Cyber Security Act, 2026 (Act No. 81 of 2026) shall be omitted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting CSA 2026, s. 20)",
+        "action": "omit section 20 of the Cyber Security Act, 2026",
+        "object": "section 20 of CSA 2026 (Act No. 81 of 2026) — Offence and punishment for gambling in cyber space",
+        "jurisdiction": "Bangladesh (amending CSA 2026)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "Section 20 of the Cyber Security Act, 2026 (Act No. 81 of 2026) shall be omitted."
+      },
+      "4_validity": {
+        "effective_from": "2026-07-01",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Published and effective immediately on 2026-07-01. Omits CSA 2026 s. 20 (Act No. 81 of 2026) without a savings clause in this Amendment Act. No repeal in workspace."
+      },
+      "5_succession": [
+        {
+          "relation": "OMITS",
+          "related_provision_id": "CSA2026_S20",
+          "target_scope": "section",
+          "certainty": "explicit",
+          "evidence_quote_en": "Section 20 of the Cyber Security Act, 2026 (Act No. 81 of 2026) shall be omitted."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure omission clause coded as NO_EXPLICIT_NORM (consistent with prior amendment-clause drafts); human reviewers should confirm NO_EXPLICIT_NORM vs. OBLIGATION and verify the legal effect of the omission without an explicit savings clause (e.g., pending proceedings under CSA 2026 s. 20, if any, under general interpretation principles)."
+    }
+  }
+]

@@ -1,0 +1,706 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bd-cyber-law-dataset.local/schemas/canonical_annotation_schema.json",
+  "title": "Bangladesh Cyber Law Canonical Legal Annotation Schema (Phase 01 / v2.0)",
+  "description": "Authoritative machine-readable schema unifying provision records, atomic normative annotations, pair-level relation annotations, statutory succession links, and structured temporal metadata across the Bangladesh Cyber Law research pilot (2006–2026).",
+  "oneOf": [
+    { "$ref": "#/$defs/raw_provision_record" },
+    { "$ref": "#/$defs/provision_annotation" },
+    { "$ref": "#/$defs/pair_annotation" }
+  ],
+  "$defs": {
+    "iso_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Calendar date in ISO-8601 YYYY-MM-DD format."
+    },
+    "nullable_iso_date": {
+      "oneOf": [
+        { "$ref": "#/$defs/iso_date" },
+        { "type": "null" }
+      ],
+      "description": "ISO-8601 date or null when absent, unverified, or not observed in official Gazette sources. Never fabricate missing dates."
+    },
+    "sha256_hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "Lowercase hexadecimal SHA-256 digest of the UTF-8 encoded source text."
+    },
+    "provision_id_pattern": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*_S[0-9]+$",
+      "description": "Canonical provision identifier, e.g., ICT2006_S57, ICT_AMEND_2013_S6, CSO2025_S50, CSA2026_S23."
+    },
+    "versioned_provision_id_pattern": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*_S[0-9]+(?:_v[0-9]+)?$",
+      "description": "Provision identifier optionally suffixed with version tag, e.g., ICT2006_S69_v1 or ICT2006_S69_v2."
+    },
+    "deontic_modality_enum": {
+      "type": "string",
+      "enum": [
+        "OBLIGATION",
+        "PROHIBITION",
+        "PERMISSION",
+        "PRIVILEGE_LIBERTY",
+        "NO_EXPLICIT_NORM",
+        "UNKNOWN"
+      ],
+      "description": "Atomic deontic modality label. PRIVILEGE_LIBERTY denotes an explicit legal freedom, immunity, or absence of duty established by the text—NOT silence. NO_EXPLICIT_NORM denotes clear non-normative text (e.g., short title, definitions, structural headings)—NOT unclear text. UNKNOWN denotes ambiguity, OCR/source uncertainty, or insufficient evidence. MIXED is prohibited; encode compound rules as separate atomic normative_units."
+    },
+    "relation_existence_enum": {
+      "type": "string",
+      "enum": [
+        "RELATED",
+        "NOT_RELATED",
+        "UNCERTAIN"
+      ],
+      "description": "Dimension B: whether a legal interaction between provision A and provision B is established. Kept strictly separate from normative_relation and statutory_succession."
+    },
+    "normative_relation_enum": {
+      "type": "string",
+      "enum": [
+        "COMPATIBLE",
+        "CONTRADICTION",
+        "EXCEPTION",
+        "UNDETERMINED",
+        "NOT_APPLICABLE"
+      ],
+      "description": "Dimension C: normative interaction between two provisions. Use NOT_APPLICABLE when relation_existence is NOT_RELATED (or when interaction is purely structural/definitional with no normative clash/qualification). Use UNDETERMINED when interaction exists or is uncertain but its normative type cannot be reliably determined."
+    },
+    "statutory_succession_enum": {
+      "type": "string",
+      "enum": [
+        "AMENDS",
+        "REPEALS",
+        "REPLACES",
+        "SAVES",
+        "INSERTS",
+        "OMITS",
+        "CORRESPONDS_TO",
+        "UNKNOWN"
+      ],
+      "description": "Dimension D: explicit or structurally evidenced statutory succession relation, kept strictly distinct from normative relations. REPEALS does NOT automatically imply REPLACES and does NOT assume whole-Act repeal."
+    },
+    "target_scope_enum": {
+      "type": "string",
+      "enum": [
+        "clause",
+        "sub_section",
+        "section",
+        "chapter",
+        "schedule",
+        "whole_act",
+        "unknown"
+      ],
+      "description": "Granularity of the target affected by a statutory succession link. Must be stated explicitly so section-level repeals/omissions are never mistaken for whole-Act repeals."
+    },
+    "evidence_certainty_enum": {
+      "type": "string",
+      "enum": [
+        "explicit",
+        "implied_requires_review",
+        "uncertain"
+      ],
+      "description": "Whether a statutory succession link rests on explicit Gazette language, implied functional/applicability correspondence requiring senior legal review, or uncertain/incomplete evidence."
+    },
+    "end_type_enum": {
+      "type": ["string", "null"],
+      "enum": [
+        "repeal",
+        "omission",
+        "uncertain_transition",
+        "no_end_observed",
+        null
+      ],
+      "description": "Reason an effective interval ended (or null if unknown/not applicable)."
+    },
+    "annotation_status_enum": {
+      "type": "string",
+      "enum": [
+        "draft_llm",
+        "human_pending",
+        "verified",
+        "adjudicated",
+        "hold"
+      ],
+      "description": "Workflow maturity state. Only 'verified' or 'adjudicated' records may enter gold evaluation."
+    },
+    "source_reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gazette_file",
+        "source_language",
+        "enactment_date",
+        "pdf_pages",
+        "gazette_pages",
+        "source_text_sha256"
+      ],
+      "properties": {
+        "gazette_file": {
+          "type": "string",
+          "pattern": "^sources/gazettes/.+\\.pdf$",
+          "description": "Relative path to the read-only official Bengali Gazette PDF."
+        },
+        "source_language": {
+          "type": "string",
+          "const": "bn",
+          "description": "Primary authoritative legal source language (Bengali)."
+        },
+        "enactment_date": {
+          "$ref": "#/$defs/iso_date",
+          "description": "Verified Gazette/enactment date of the source instrument."
+        },
+        "pdf_pages": {
+          "type": "string",
+          "minLength": 1,
+          "description": "1-indexed PDF page or page range (e.g., '1', '2-3', '31-32')."
+        },
+        "gazette_pages": {
+          "type": "string",
+          "description": "Printed Bangladesh Gazette page number(s) if visible on the scan; empty string if absent/unprinted."
+        },
+        "source_text_sha256": {
+          "$ref": "#/$defs/sha256_hex",
+          "description": "SHA-256 checksum of the unmodified source_text_bn string."
+        }
+      }
+    },
+    "evidence_span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "quote_bn",
+        "source_text_sha256"
+      ],
+      "properties": {
+        "quote_bn": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Verbatim Bengali evidence span copied directly from source_text_bn without silent normalization."
+        },
+        "quote_en": {
+          "type": ["string", "null"],
+          "description": "Optional faithful English gloss of quote_bn for readability; never replaces quote_bn as authority."
+        },
+        "char_start": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "description": "Optional 0-indexed Unicode code-point start offset in source_text_bn."
+        },
+        "char_end": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "description": "Optional exclusive Unicode code-point end offset in source_text_bn."
+        },
+        "source_text_sha256": {
+          "$ref": "#/$defs/sha256_hex",
+          "description": "SHA-256 checksum of the source_text_bn against which the span is anchored."
+        },
+        "gazette_file": {
+          "type": ["string", "null"],
+          "pattern": "^sources/gazettes/.+\\.pdf$"
+        },
+        "pdf_pages": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "scope_tuple": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subject", "action", "object", "jurisdiction"],
+      "properties": {
+        "subject": {
+          "type": ["string", "null"],
+          "description": "Actor(s) to whom the atomic rule applies (e.g., 'any person', 'Government', 'Director General')."
+        },
+        "action": {
+          "type": ["string", "null"],
+          "description": "Regulated verb/conduct (e.g., 'publish or broadcast', 'establish Cyber Tribunal', 'submit quarterly report')."
+        },
+        "object": {
+          "type": ["string", "null"],
+          "description": "Target entity/material affected by the action (e.g., 'computer system', 'electronic data-information')."
+        },
+        "jurisdiction": {
+          "type": ["string", "null"],
+          "description": "Territorial or legal jurisdiction (default inferred only when explicitly stated in the Act, e.g., whole of Bangladesh per ICT Act 2006 s.1(2))."
+        }
+      }
+    },
+    "condition_info": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["present", "text_bn", "text_en"],
+      "properties": {
+        "present": {
+          "type": "string",
+          "enum": ["yes", "no", "unknown"],
+          "description": "Whether an explicit conditional/proviso clause restricts applicability of the atomic norm."
+        },
+        "text_bn": {
+          "type": ["string", "null"],
+          "description": "Verbatim Bengali condition/proviso span when present='yes'; null otherwise."
+        },
+        "text_en": {
+          "type": ["string", "null"],
+          "description": "Faithful English gloss of text_bn when present='yes'; null otherwise."
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "present": { "const": "yes" } } },
+          "then": { "properties": { "text_bn": { "type": "string", "minLength": 1 } } }
+        },
+        {
+          "if": { "properties": { "present": { "const": "no" } } },
+          "then": { "properties": { "text_bn": { "type": "null" } } }
+        }
+      ]
+    },
+    "temporal_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "publication_date",
+        "enactment_or_assent_date",
+        "commencement_date",
+        "effective_from",
+        "effective_to",
+        "source_event_date",
+        "temporal_uncertainty"
+      ],
+      "properties": {
+        "publication_date": {
+          "$ref": "#/$defs/nullable_iso_date",
+          "description": "Date the instrument appeared in the Bangladesh Extraordinary Gazette."
+        },
+        "enactment_or_assent_date": {
+          "$ref": "#/$defs/nullable_iso_date",
+          "description": "Date of Presidential assent (Acts) or promulgation (Ordinances)."
+        },
+        "commencement_date": {
+          "$ref": "#/$defs/nullable_iso_date",
+          "description": "Date the instrument or provision enters into force per commencement clause or notification."
+        },
+        "effective_from": {
+          "$ref": "#/$defs/nullable_iso_date",
+          "description": "Inclusive start date of the half-open validity interval [effective_from, effective_to). May precede publication_date for retroactive statutes (e.g., Act 41 of 2009 deemed effective 2006-10-08; Act 81 of 2026 deemed effective 2025-05-21)."
+        },
+        "effective_to": {
+          "$ref": "#/$defs/nullable_iso_date",
+          "description": "Exclusive end date of the half-open validity interval [effective_from, effective_to); null if no end observed or unknown."
+        },
+        "source_event_date": {
+          "$ref": "#/$defs/nullable_iso_date",
+          "description": "Date of the legislative event that created, modified, repealed, omitted, or saved this record/version."
+        },
+        "temporal_uncertainty": {
+          "type": "boolean",
+          "description": "True when any relevant date, retroactive scope, savings window, or interim ordinance (e.g., Ord. 4 of 2013) is missing or ambiguous."
+        },
+        "temporal_uncertainty_note": {
+          "type": ["string", "null"],
+          "description": "Explanation required whenever temporal_uncertainty is true."
+        },
+        "end_type": {
+          "$ref": "#/$defs/end_type_enum"
+        },
+        "hold_flag": {
+          "type": "boolean",
+          "default": false,
+          "description": "True when temporal state is quarantined pending missing authoritative Gazette source."
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "temporal_uncertainty": { "const": true } } },
+          "then": {
+            "required": ["temporal_uncertainty_note"],
+            "properties": { "temporal_uncertainty_note": { "type": "string", "minLength": 1 } }
+          }
+        }
+      ]
+    },
+    "atomic_normative_unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "norm_id",
+        "sub_reference",
+        "deontic_modality",
+        "scope",
+        "condition",
+        "evidence",
+        "uncertainty_flag",
+        "uncertainty_note"
+      ],
+      "properties": {
+        "norm_id": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*_S[0-9]+(?:_v[0-9]+)?_N[0-9]+$",
+          "description": "Unique identifier for an atomic norm inside a provision, e.g., ICT2006_S68_v1_N1."
+        },
+        "sub_reference": {
+          "type": ["string", "null"],
+          "description": "Sub-section/clause/proviso reference (e.g., 's.68(1)', 's.23(1)(d) proviso')."
+        },
+        "deontic_modality": {
+          "$ref": "#/$defs/deontic_modality_enum"
+        },
+        "scope": {
+          "$ref": "#/$defs/scope_tuple"
+        },
+        "condition": {
+          "$ref": "#/$defs/condition_info"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence_span"
+        },
+        "uncertainty_flag": {
+          "type": "boolean"
+        },
+        "uncertainty_note": {
+          "type": ["string", "null"]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "anyOf": [
+              { "properties": { "deontic_modality": { "const": "UNKNOWN" } } },
+              { "properties": { "uncertainty_flag": { "const": true } } }
+            ]
+          },
+          "then": {
+            "properties": { "uncertainty_note": { "type": "string", "minLength": 1 } }
+          }
+        }
+      ]
+    },
+    "statutory_succession_link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "succession_id",
+        "relation",
+        "source_provision_id",
+        "target_provision_id",
+        "target_scope",
+        "certainty",
+        "evidence",
+        "event_date",
+        "note"
+      ],
+      "properties": {
+        "succession_id": {
+          "type": "string",
+          "pattern": "^SUC-[0-9]+$"
+        },
+        "relation": {
+          "$ref": "#/$defs/statutory_succession_enum"
+        },
+        "source_provision_id": {
+          "$ref": "#/$defs/versioned_provision_id_pattern",
+          "description": "Provision performing the statutory action (e.g., CSA2023_S59, ICT_AMEND_2013_S6)."
+        },
+        "target_provision_id": {
+          "type": ["string", "null"],
+          "description": "Provision or Act identifier affected (e.g., ICT2006_S69, DSA2018), or null if target reference is missing/unresolved."
+        },
+        "target_scope": {
+          "$ref": "#/$defs/target_scope_enum"
+        },
+        "certainty": {
+          "$ref": "#/$defs/evidence_certainty_enum"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence_span"
+        },
+        "event_date": {
+          "$ref": "#/$defs/nullable_iso_date"
+        },
+        "note": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "llm_audit_metadata": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["llm_prelabel", "llm_model", "prompt_id", "run_date", "llm_agree_with_expert"],
+      "properties": {
+        "llm_prelabel": { "type": ["string", "null"] },
+        "llm_model": { "type": ["string", "null"] },
+        "prompt_id": { "type": ["string", "null"] },
+        "run_date": { "$ref": "#/$defs/nullable_iso_date" },
+        "llm_agree_with_expert": { "type": ["boolean", "null"] }
+      },
+      "description": "Isolated provenance for optional LLM pre-labels. Must never overwrite or substitute for human/expert gold labels."
+    },
+    "annotation_meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "annotator_id",
+        "reviewer_id",
+        "adjudicator_id",
+        "annotated_date",
+        "uncertainty_flag",
+        "uncertainty_note",
+        "llm_audit"
+      ],
+      "properties": {
+        "status": { "$ref": "#/$defs/annotation_status_enum" },
+        "annotator_id": { "type": ["string", "null"] },
+        "reviewer_id": { "type": ["string", "null"] },
+        "adjudicator_id": { "type": ["string", "null"] },
+        "annotated_date": { "$ref": "#/$defs/nullable_iso_date" },
+        "uncertainty_flag": { "type": "boolean" },
+        "uncertainty_note": { "type": ["string", "null"] },
+        "llm_audit": { "$ref": "#/$defs/llm_audit_metadata" }
+      }
+    },
+    "raw_provision_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seq",
+        "provision_id",
+        "act_id",
+        "act_name",
+        "act_number",
+        "section_number",
+        "chapter",
+        "heading_en",
+        "heading_bn",
+        "dataset_language",
+        "source",
+        "source_text_bn",
+        "text_en",
+        "english_text_status"
+      ],
+      "properties": {
+        "global_seq": { "type": "integer", "minimum": 1 },
+        "seq": { "type": "integer", "minimum": 1 },
+        "provision_id": { "$ref": "#/$defs/provision_id_pattern" },
+        "act_id": { "type": "string", "minLength": 1 },
+        "act_name": { "type": "string", "minLength": 1 },
+        "act_number": { "type": "string", "minLength": 1 },
+        "section_number": { "type": "integer", "minimum": 1 },
+        "chapter": { "type": "string", "minLength": 1 },
+        "heading_en": { "type": "string", "minLength": 1 },
+        "heading_bn": { "type": "string", "minLength": 1 },
+        "dataset_language": { "type": "string", "const": "en" },
+        "source": { "$ref": "#/$defs/source_reference" },
+        "source_text_bn": { "type": "string", "minLength": 1 },
+        "text_en": { "type": "string", "minLength": 1 },
+        "english_text_status": {
+          "type": "string",
+          "enum": [
+            "faithful_translation_from_bn_gazette_pending_legal_review",
+            "verified_legal_translation",
+            "ocr_pending_legal_review"
+          ]
+        },
+        "audit_note": { "type": "string" }
+      },
+      "description": "Validates the existing raw, version-free Gazette provision records stored in provisions/*_complete.json and provisions/all_9_acts_full.json without altering them."
+    },
+    "provision_annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "schema_version",
+        "provision_id",
+        "version_id",
+        "source",
+        "source_text_bn",
+        "temporal",
+        "normative_units",
+        "statutory_succession",
+        "annotation_meta"
+      ],
+      "properties": {
+        "record_type": { "const": "provision_annotation" },
+        "schema_version": { "const": "2.0" },
+        "provision_id": { "$ref": "#/$defs/provision_id_pattern" },
+        "version_id": { "$ref": "#/$defs/versioned_provision_id_pattern" },
+        "source": { "$ref": "#/$defs/source_reference" },
+        "source_text_bn": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Unmodified Bengali Gazette text anchored to source.source_text_sha256."
+        },
+        "temporal": { "$ref": "#/$defs/temporal_metadata" },
+        "normative_units": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/atomic_normative_unit" },
+          "description": "One or more atomic normative annotations for the provision. Never use MIXED as a substitute for multiple entries."
+        },
+        "statutory_succession": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/statutory_succession_link" },
+          "description": "Statutory succession links originating from this provision (may be empty if the provision performs no amendment/repeal/savings/etc.)."
+        },
+        "annotation_meta": { "$ref": "#/$defs/annotation_meta" }
+      }
+    },
+    "pair_annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "schema_version",
+        "pair_id",
+        "provision_a_id",
+        "provision_b_id",
+        "relation_existence",
+        "normative_relation",
+        "statutory_succession",
+        "temporal_context",
+        "evidence_a",
+        "evidence_b",
+        "rationale",
+        "senior_review_required",
+        "synthetic_pair",
+        "annotation_meta"
+      ],
+      "properties": {
+        "record_type": { "const": "pair_annotation" },
+        "schema_version": { "const": "2.0" },
+        "pair_id": {
+          "type": "string",
+          "pattern": "^PAIR-[0-9]{3,}$"
+        },
+        "provision_a_id": { "$ref": "#/$defs/versioned_provision_id_pattern" },
+        "provision_b_id": { "$ref": "#/$defs/versioned_provision_id_pattern" },
+        "relation_existence": { "$ref": "#/$defs/relation_existence_enum" },
+        "normative_relation": { "$ref": "#/$defs/normative_relation_enum" },
+        "statutory_succession": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/statutory_succession_link" },
+          "description": "Separate statutory succession relation(s) between A and B; may be empty if purely normative or unrelated."
+        },
+        "temporal_context": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "as_of_date",
+            "incident_date",
+            "case_stage",
+            "savings_basis",
+            "temporal_overlap",
+            "temporal_uncertainty",
+            "temporal_uncertainty_note"
+          ],
+          "properties": {
+            "as_of_date": { "$ref": "#/$defs/nullable_iso_date" },
+            "incident_date": { "$ref": "#/$defs/nullable_iso_date" },
+            "case_stage": {
+              "type": ["string", "null"],
+              "enum": [
+                "pre_repeal_pending",
+                "under_investigation",
+                "post_repeal_prospective",
+                "appeal_pending",
+                "not_applicable",
+                "unknown",
+                null
+              ]
+            },
+            "savings_basis": { "type": ["string", "null"] },
+            "temporal_overlap": {
+              "type": "string",
+              "enum": ["overlapping", "non_overlapping", "partial_overlap", "unknown"]
+            },
+            "temporal_uncertainty": { "type": "boolean" },
+            "temporal_uncertainty_note": { "type": ["string", "null"] }
+          },
+          "allOf": [
+            {
+              "if": { "properties": { "temporal_uncertainty": { "const": true } } },
+              "then": {
+                "properties": { "temporal_uncertainty_note": { "type": "string", "minLength": 1 } }
+              }
+            }
+          ]
+        },
+        "evidence_a": { "$ref": "#/$defs/evidence_span" },
+        "evidence_b": { "$ref": "#/$defs/evidence_span" },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Concise evidence-grounded justification explaining the relation_existence, normative_relation, and any statutory_succession links."
+        },
+        "senior_review_required": {
+          "type": "boolean",
+          "description": "Must be true for implied succession/supersession, unresolved savings questions, or UNDETERMINED/UNCERTAIN pairs."
+        },
+        "synthetic_pair": {
+          "type": "boolean",
+          "default": false,
+          "description": "True only for controlled counterfactual/stress-test pairs; false for real statutory pairs."
+        },
+        "annotation_meta": { "$ref": "#/$defs/annotation_meta" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "relation_existence": { "const": "NOT_RELATED" } } },
+          "then": {
+            "properties": {
+              "normative_relation": { "const": "NOT_APPLICABLE" },
+              "statutory_succession": { "maxItems": 0 }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "relation_existence": { "const": "RELATED" },
+              "normative_relation": { "const": "NOT_APPLICABLE" }
+            }
+          },
+          "then": {
+            "properties": {
+              "statutory_succession": { "minItems": 1 }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "relation_existence": { "const": "UNCERTAIN" } } },
+          "then": {
+            "properties": {
+              "normative_relation": {
+                "enum": ["UNDETERMINED", "NOT_APPLICABLE"]
+              },
+              "senior_review_required": { "const": true }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "normative_relation": { "const": "UNDETERMINED" } } },
+          "then": { "properties": { "senior_review_required": { "const": true } } }
+        },
+        {
+          "if": {
+            "properties": {
+              "statutory_succession": {
+                "contains": {
+                  "properties": { "certainty": { "const": "implied_requires_review" } },
+                  "required": ["certainty"]
+                }
+              }
+            }
+          },
+          "then": { "properties": { "senior_review_required": { "const": true } } }
+        }
+      ]
+    }
+  }
+}

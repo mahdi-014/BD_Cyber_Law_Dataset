@@ -1,0 +1,229 @@
+[
+  {
+    "provision_id": "ICT_AMEND_2013_S1",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 1,
+    "rule_seq": 1,
+    "heading_en": "Short title and commencement",
+    "text_en": "1. Short title and commencement.—(1) This Act shall be called the Information and Communication Technology (Amendment) Act, 2013.\n(2) It shall come into force immediately.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Information and Communication Technology (Amendment) Act, 2013",
+        "action": "cite short title and commence",
+        "object": "this Act",
+        "jurisdiction": "whole of Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "(1) This Act shall be called the Information and Communication Technology (Amendment) Act, 2013. (2) It shall come into force immediately."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": false,
+        "note": "Enacted and commenced immediately on 2013-10-09. Note: interim predecessor Ordinance No. 4 of 2013 (repealed/saved by s. 10 of this Act) is missing from the primary Gazette corpus."
+      },
+      "5_succession": []
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S2",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 2,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 54 of Act 39 of 2006",
+    "text_en": "2. Amendment of section 54 of Act No. 39 of 2006.—In sub-section (2) of section 54 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006), hereinafter referred to as the said Act, for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting ICT Act 2006, s. 54(2))",
+        "action": "substitute penalty term from 'not exceeding ten years' to 'not exceeding fourteen years and not less than seven years'",
+        "object": "sub-section (2) of section 54 of ICT Act 2006 (Act No. 39 of 2006)",
+        "jurisdiction": "whole of Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": "2018-10-08",
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. The target provision (ICT Act 2006, s. 54) was later repealed/omitted on 2018-10-08 by DSA 2018, s. 61(1), subject to savings for pending cases under s. 61(2). Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "ICT2006_S54",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "In sub-section (2) of section 54 of the Information and Communication Technology Act, 2006 (Act No. 39 of 2006), ... for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure amending/substitution rule: reviewers should confirm whether textual substitution clauses use NO_EXPLICIT_NORM (preferred for constitutive amendments) or OBLIGATION."
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S3",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 3,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 56 of Act 39 of 2006",
+    "text_en": "3. Amendment of section 56 of Act No. 39 of 2006.—In sub-section (2) of section 56 of the said Act, for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting ICT Act 2006, s. 56(2))",
+        "action": "substitute penalty term from 'not exceeding ten years' to 'not exceeding fourteen years and not less than seven years'",
+        "object": "sub-section (2) of section 56 of ICT Act 2006 (Act No. 39 of 2006)",
+        "jurisdiction": "whole of Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": "2018-10-08",
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. The target provision (ICT Act 2006, s. 56) was later repealed/omitted on 2018-10-08 by DSA 2018, s. 61(1), subject to savings for pending cases under s. 61(2). Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "ICT2006_S56",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "In sub-section (2) of section 56 of the said Act, for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure amending/substitution rule: reviewers should confirm NO_EXPLICIT_NORM vs. OBLIGATION."
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S4",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 4,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 57 of Act 39 of 2006",
+    "text_en": "4. Amendment of section 57 of Act No. 39 of 2006.—In sub-section (2) of section 57 of the said Act, for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting ICT Act 2006, s. 57(2))",
+        "action": "substitute penalty term from 'not exceeding ten years' to 'not exceeding fourteen years and not less than seven years'",
+        "object": "sub-section (2) of section 57 of ICT Act 2006 (Act No. 39 of 2006)",
+        "jurisdiction": "whole of Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": "2018-10-08",
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. The target provision (ICT Act 2006, s. 57) was later repealed/omitted on 2018-10-08 by DSA 2018, s. 61(1), subject to savings for pending cases under s. 61(2). Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "ICT2006_S57",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "In sub-section (2) of section 57 of the said Act, for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure amending/substitution rule: reviewers should confirm NO_EXPLICIT_NORM vs. OBLIGATION."
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S5",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 5,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 61 of Act 39 of 2006",
+    "text_en": "5. Amendment of section 61 of Act No. 39 of 2006.—In sub-section (2) of section 61 of the said Act, for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting ICT Act 2006, s. 61(2))",
+        "action": "substitute penalty term from 'not exceeding ten years' to 'not exceeding fourteen years and not less than seven years'",
+        "object": "sub-section (2) of section 61 of ICT Act 2006 (Act No. 39 of 2006)",
+        "jurisdiction": "whole of Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Unlike ss. 54, 56, and 57, ICT Act 2006 s. 61 was NOT repealed by DSA 2018 s. 61(1); no repeal or omission of s. 61 appears in the 9-Act corpus. Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "ICT2006_S61",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "In sub-section (2) of section 61 of the said Act, for the words \"imprisonment for a term not exceeding ten years\", the words \"imprisonment for a term not exceeding fourteen years and not less than seven years\" shall be substituted."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2026-12-31",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure amending/substitution rule: reviewers should confirm NO_EXPLICIT_NORM vs. OBLIGATION."
+    }
+  }
+]

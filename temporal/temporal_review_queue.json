@@ -1,0 +1,380 @@
+{
+  "schema_version": "2.0-temporal",
+  "total_items": 37,
+  "blocked_items": 1,
+  "review_events": [
+    {
+      "queue_id": "REV-EV-EV-004",
+      "source_kind": "event",
+      "ref_id": "EV-004",
+      "event_type": "RETROSPECTIVE_COMMENCEMENT",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/02_2009-07-09_ICT_Amendment_2009_Act41.pdf",
+      "pdf_page": "1",
+      "question": "Published 2009-07-09 but deemed effective 2006-10-08 under s.1(2). Confirm legal treatment of pre-publication period 2006-10-08..2009-07-08."
+    },
+    {
+      "queue_id": "REV-EV-EV-016",
+      "source_kind": "event",
+      "ref_id": "EV-016",
+      "event_type": "RETROSPECTIVE_COMMENCEMENT",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/08_2026-04-10_Cyber_Security_Act_2026_Act81.pdf",
+      "pdf_page": "1",
+      "question": "Published/assented 2026-04-10 but deemed effective 2025-05-21 under s.1(2). Do not conflate with publication_date."
+    },
+    {
+      "queue_id": "REV-EV-EV-019",
+      "source_kind": "event",
+      "ref_id": "EV-019",
+      "event_type": "SUBSTITUTION",
+      "affected": "ICT2006_S18",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/02_2009-07-09_ICT_Amendment_2009_Act41.pdf",
+      "pdf_page": "2",
+      "question": "Substitutes marginal note and sub-section (1) of ICT2006_S18; sub-sections (2)-(7) remain unchanged. Retrospective effective date 2006-10-08 (publication 2009-07-09)."
+    },
+    {
+      "queue_id": "REV-EV-EV-028",
+      "source_kind": "event",
+      "ref_id": "EV-028",
+      "event_type": "OMISSION",
+      "affected": "ICT2006_S80",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/03_2013-10-09_ICT_Amendment_2013_Act42.pdf",
+      "pdf_page": "3",
+      "question": "Omits 'প্রকাশ্য স্থান, ইত্যাদিতে' and comma from ICT2006_S80 marginal note; confirm whitespace normalization in derived text."
+    },
+    {
+      "queue_id": "REV-EV-EV-030",
+      "source_kind": "event",
+      "ref_id": "EV-030",
+      "event_type": "REPEAL",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/03_2013-10-09_ICT_Amendment_2013_Act42.pdf",
+      "pdf_page": "3",
+      "question": "Repeals missing primary source Ordinance No. 4 of 2013. Exact contents and commencement date of Ord. 4/2013 are NOT reconstructed."
+    },
+    {
+      "queue_id": "REV-EV-EV-031",
+      "source_kind": "event",
+      "ref_id": "EV-031",
+      "event_type": "SAVINGS",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/03_2013-10-09_ICT_Amendment_2013_Act42.pdf",
+      "pdf_page": "3",
+      "question": "Saves acts and measures taken under missing Ordinance No. 4 of 2013."
+    },
+    {
+      "queue_id": "REV-EV-EV-032",
+      "source_kind": "event",
+      "ref_id": "EV-032",
+      "event_type": "UNKNOWN",
+      "affected": "ICT2006_S54,S55,S56,S57,S61,S66,S69,S75,S76,S80",
+      "status": "BLOCKED",
+      "gazette_file": "sources/gazettes/03_2013-10-09_ICT_Amendment_2013_Act42.pdf",
+      "pdf_page": "3",
+      "question": "MISSING PRIMARY SOURCE: Ordinance No. 4 of 2013 Gazette PDF is unavailable; interim window 2013-01-01 to 2013-10-08 is quarantined. Do NOT infer text or dates."
+    },
+    {
+      "queue_id": "REV-EV-EV-033",
+      "source_kind": "event",
+      "ref_id": "EV-033",
+      "event_type": "OMISSION",
+      "affected": "ICT2006_S54",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/04_2018-10-08_DSA_2018_Act46.pdf",
+      "pdf_page": "24",
+      "question": "DSA2018 s.61(1) uses 'বিলুপ্ত ... হইবে' for ICT2006_S54 ONLY (not whole-Act repeal of ICT 2006). Legal review required on OMITS vs REPEALS terminology."
+    },
+    {
+      "queue_id": "REV-EV-EV-034",
+      "source_kind": "event",
+      "ref_id": "EV-034",
+      "event_type": "OMISSION",
+      "affected": "ICT2006_S55",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/04_2018-10-08_DSA_2018_Act46.pdf",
+      "pdf_page": "24",
+      "question": "DSA2018 s.61(1) uses 'বিলুপ্ত ... হইবে' for ICT2006_S55 ONLY (not whole-Act repeal of ICT 2006). Legal review required on OMITS vs REPEALS terminology."
+    },
+    {
+      "queue_id": "REV-EV-EV-035",
+      "source_kind": "event",
+      "ref_id": "EV-035",
+      "event_type": "OMISSION",
+      "affected": "ICT2006_S56",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/04_2018-10-08_DSA_2018_Act46.pdf",
+      "pdf_page": "24",
+      "question": "DSA2018 s.61(1) uses 'বিলুপ্ত ... হইবে' for ICT2006_S56 ONLY (not whole-Act repeal of ICT 2006). Legal review required on OMITS vs REPEALS terminology."
+    },
+    {
+      "queue_id": "REV-EV-EV-036",
+      "source_kind": "event",
+      "ref_id": "EV-036",
+      "event_type": "OMISSION",
+      "affected": "ICT2006_S57",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/04_2018-10-08_DSA_2018_Act46.pdf",
+      "pdf_page": "24",
+      "question": "DSA2018 s.61(1) uses 'বিলুপ্ত ... হইবে' for ICT2006_S57 ONLY (not whole-Act repeal of ICT 2006). Legal review required on OMITS vs REPEALS terminology."
+    },
+    {
+      "queue_id": "REV-EV-EV-037",
+      "source_kind": "event",
+      "ref_id": "EV-037",
+      "event_type": "OMISSION",
+      "affected": "ICT2006_S66",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/04_2018-10-08_DSA_2018_Act46.pdf",
+      "pdf_page": "24",
+      "question": "DSA2018 s.61(1) uses 'বিলুপ্ত ... হইবে' for ICT2006_S66 ONLY (not whole-Act repeal of ICT 2006). Legal review required on OMITS vs REPEALS terminology."
+    },
+    {
+      "queue_id": "REV-EV-EV-038",
+      "source_kind": "event",
+      "ref_id": "EV-038",
+      "event_type": "SAVINGS",
+      "affected": "ICT2006_S54,S55,S56,S57,S66",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/04_2018-10-08_DSA_2018_Act46.pdf",
+      "pdf_page": "24",
+      "question": "Saves pending Tribunal proceedings/cases under omitted ICT2006 ss.54-57,66. Does NOT imply prospective general applicability."
+    },
+    {
+      "queue_id": "REV-EV-EV-040",
+      "source_kind": "event",
+      "ref_id": "EV-040",
+      "event_type": "SAVINGS",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/05_2023-09-18_CSA_2023.pdf",
+      "pdf_page": "23-24",
+      "question": "Saves pending cases/appeals under DSA 2018 (s.59(2)-(3) and institutional continuity). Legal interpretation required for case-stage validity."
+    },
+    {
+      "queue_id": "REV-EV-EV-041",
+      "source_kind": "event",
+      "ref_id": "EV-041",
+      "event_type": "REPEAL",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/06_2025-05-21_Cyber_Security_Ordinance_2025_Ord25.pdf",
+      "pdf_page": "31-32",
+      "question": "Original Gazette prints '(২০২৩ সনের ৩৮ নং আইন)' (typo for Act No. 39 of 2023), later corrected by Ord. 54 of 2025 s.3(a)."
+    },
+    {
+      "queue_id": "REV-EV-EV-042",
+      "source_kind": "event",
+      "ref_id": "EV-042",
+      "event_type": "SAVINGS",
+      "affected": "CSA2023_S17,S18,S19,S20,S22,S23,S30,S32,S35",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/06_2025-05-21_Cyber_Security_Ordinance_2025_Ord25.pdf",
+      "pdf_page": "31-32",
+      "question": "Saves pending/investigated cases under CSA 2023 ss.17,18,19,20,22,23,30,32,35 and abetment (s.50(2)-(3)). Institutional continuity in s.50(5)."
+    },
+    {
+      "queue_id": "REV-EV-EV-043",
+      "source_kind": "event",
+      "ref_id": "EV-043",
+      "event_type": "REPEAL",
+      "affected": "CSA2023_S21,S24,S25,S26,S27,S28,S29,S31,S34",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/06_2025-05-21_Cyber_Security_Ordinance_2025_Ord25.pdf",
+      "pdf_page": "31-32",
+      "question": "Statutory abatement/annulment directive: cancels pending/investigated cases and deems sentences/fines cancelled under CSA 2023 ss.21,24,25,26,27,28,29,31,34."
+    },
+    {
+      "queue_id": "REV-EV-EV-047",
+      "source_kind": "event",
+      "ref_id": "EV-047",
+      "event_type": "INSERTION",
+      "affected": "CSO2025_S50",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/07_2025-10-22_Cyber_Security_Amendment_Ord_2025_Ord54.pdf",
+      "pdf_page": "2",
+      "question": "Inserts new sub-section (4a) into CSO2025 s.50 abating pending cases and annulling sentences/fines under DSA 2018 ss.21,24,25,26,27,28,29,31."
+    },
+    {
+      "queue_id": "REV-EV-EV-048",
+      "source_kind": "event",
+      "ref_id": "EV-048",
+      "event_type": "REPEAL",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/08_2026-04-10_Cyber_Security_Act_2026_Act81.pdf",
+      "pdf_page": "34-35",
+      "question": "Re-enacts repeal of CSA 2023 (Act No. 39 of 2023); publication 2026-04-10, deemed effective 2025-05-21 per s.1(2)."
+    },
+    {
+      "queue_id": "REV-EV-EV-049",
+      "source_kind": "event",
+      "ref_id": "EV-049",
+      "event_type": "SAVINGS",
+      "affected": "CSA2023_S17,S18,S19,S20,S22,S23,S30,S32,S35",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/08_2026-04-10_Cyber_Security_Act_2026_Act81.pdf",
+      "pdf_page": "34-35",
+      "question": "Saves pending/investigated cases under CSA 2023 ss.17,18,19,20,22,23,30,32,35; s.50(6) also saves institutional continuity and Ordinance acts."
+    },
+    {
+      "queue_id": "REV-EV-EV-050",
+      "source_kind": "event",
+      "ref_id": "EV-050",
+      "event_type": "REPEAL",
+      "affected": "CSA2023_S21,S24,S25,S26,S27,S28,S29,S31,S34",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/08_2026-04-10_Cyber_Security_Act_2026_Act81.pdf",
+      "pdf_page": "34-35",
+      "question": "Abatement/annulment directive for pending cases and sentences under CSA 2023 ss.21,24,25,26,27,28,29,31,34."
+    },
+    {
+      "queue_id": "REV-EV-EV-051",
+      "source_kind": "event",
+      "ref_id": "EV-051",
+      "event_type": "REPEAL",
+      "affected": "DSA2018_S21,S24,S25,S26,S27,S28,S29,S31",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/08_2026-04-10_Cyber_Security_Act_2026_Act81.pdf",
+      "pdf_page": "34-35",
+      "question": "Abatement/annulment directive for pending cases and sentences under DSA 2018 ss.21,24,25,26,27,28,29,31."
+    },
+    {
+      "queue_id": "REV-EV-EV-052",
+      "source_kind": "event",
+      "ref_id": "EV-052",
+      "event_type": "REPEAL",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/08_2026-04-10_Cyber_Security_Act_2026_Act81.pdf",
+      "pdf_page": "36",
+      "question": "Repeals Ordinance 25 of 2025. Note interaction with retrospective commencement of Act 81 (2025-05-21) under s.1(2) — keep publication_date 2026-04-10 distinct."
+    },
+    {
+      "queue_id": "REV-EV-EV-053",
+      "source_kind": "event",
+      "ref_id": "EV-053",
+      "event_type": "REPEAL",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/08_2026-04-10_Cyber_Security_Act_2026_Act81.pdf",
+      "pdf_page": "36",
+      "question": "Repeals Ordinance 54 of 2025. Interaction with retrospective Act 81 s.1(2) requires expert review."
+    },
+    {
+      "queue_id": "REV-EV-EV-054",
+      "source_kind": "event",
+      "ref_id": "EV-054",
+      "event_type": "SAVINGS",
+      "affected": "whole_act",
+      "status": "REVIEW_REQUIRED",
+      "gazette_file": "sources/gazettes/08_2026-04-10_Cyber_Security_Act_2026_Act81.pdf",
+      "pdf_page": "36",
+      "question": "Saves acts done, measures taken, and proceedings initiated under Ordinances 25 and 54 of 2025."
+    }
+  ],
+  "review_gaps": [
+    {
+      "queue_id": "REV-GAP-001",
+      "source_kind": "gap",
+      "ref_id": "GAP-001",
+      "affected": "ORD_4_2013 / ICT2006_S54,S55,S56,S57,S61,S66,S69,S75,S76,S80",
+      "status": "BLOCKED",
+      "question": "Acquire official BG Press Gazette PDF of Ordinance No. 4 of 2013; do not reconstruct from secondary sources."
+    },
+    {
+      "queue_id": "REV-GAP-002",
+      "source_kind": "gap",
+      "ref_id": "GAP-002",
+      "affected": "DSA2018_S61 / ICT2006_S54,S55,S56,S57,S66",
+      "status": "REVIEW_REQUIRED",
+      "question": "Senior Bangladesh legal expert adjudication on legislative drafting distinction."
+    },
+    {
+      "queue_id": "REV-GAP-003",
+      "source_kind": "gap",
+      "ref_id": "GAP-003",
+      "affected": "DSA2018_S61(2), CSA2023_S59(2)-(3), CSO2025_S50(2)-(3),(5), CSA2026_S50(2)-(3),(6), CSA2026_S51(2)",
+      "status": "REVIEW_REQUIRED",
+      "question": "Legal expert review specifying case_stage-conditioned applicability."
+    },
+    {
+      "queue_id": "REV-GAP-004",
+      "source_kind": "gap",
+      "ref_id": "GAP-004",
+      "affected": "ICT2006_S57 <-> DSA2018_S25,S28,S29,S31 (and Penal Code s.499)",
+      "status": "REVIEW_REQUIRED",
+      "question": "Senior legal expert adjudication + acquire official Penal Code s.499 text if evaluating defamation scope."
+    },
+    {
+      "queue_id": "REV-GAP-005",
+      "source_kind": "gap",
+      "ref_id": "GAP-005",
+      "affected": "CSO2025_S50(1)",
+      "status": "REVIEW_REQUIRED",
+      "question": "Legal expert confirmation of curative effect of Ord. 54 of 2025 s.3(a)."
+    },
+    {
+      "queue_id": "REV-GAP-006",
+      "source_kind": "gap",
+      "ref_id": "GAP-006",
+      "affected": "ICT_AMEND_2009 / ICT2006_S18",
+      "status": "REVIEW_REQUIRED",
+      "question": "Legal confirmation of handling pre-publication actions taken under original s.18 (2006-10-08..2009-07-08)."
+    },
+    {
+      "queue_id": "REV-GAP-007",
+      "source_kind": "gap",
+      "ref_id": "GAP-007",
+      "affected": "CSA2026 / CSO2025 / CSO_AMEND_2025",
+      "status": "REVIEW_REQUIRED",
+      "question": "Legal expert confirmation of authoritative as_of_date representation for 2025-05-21..2026-04-09."
+    },
+    {
+      "queue_id": "REV-GAP-008",
+      "source_kind": "gap",
+      "ref_id": "GAP-008",
+      "affected": "ICT2006_S80_v2",
+      "status": "REVIEW_REQUIRED",
+      "question": "Editorial check against official consolidated Bangladesh Laws text (if published)."
+    },
+    {
+      "queue_id": "REV-GAP-009",
+      "source_kind": "gap",
+      "ref_id": "GAP-009",
+      "affected": "CSO2025_S2, CSO2025_S25, CSA2026_S2, CSA2026_S25",
+      "status": "REVIEW_REQUIRED",
+      "question": "Human legal proofread against official PDFs pp. 5-7, 9, 22 (CSO2025) and pp. 5-7, 9, 24 (CSA2026)."
+    },
+    {
+      "queue_id": "REV-GAP-010",
+      "source_kind": "gap",
+      "ref_id": "GAP-010",
+      "affected": "ICT2006 (11 audit_note items), DSA2018_S21 (1 audit_note), Proposal Hohfeld [?]",
+      "status": "REVIEW_REQUIRED",
+      "question": "Verify scan glyphs and supply exact Hohfeld bibliographic citation prior to publication."
+    },
+    {
+      "queue_id": "REV-GAP-011",
+      "source_kind": "gap",
+      "ref_id": "GAP-011",
+      "affected": "CSO2025_S50(4), CSO_AMEND_2025_S3(b), CSA2026_S50(4)-(5)",
+      "status": "REVIEW_REQUIRED",
+      "question": "Legal expert review + decide whether schema v2.1 should add ABATES/ANNULS subtype."
+    },
+    {
+      "queue_id": "REV-GAP-012",
+      "source_kind": "gap",
+      "ref_id": "GAP-012",
+      "affected": "CSA_AMEND_2026_S2 / CSA2026_S20",
+      "status": "REVIEW_REQUIRED",
+      "question": "Legal expert review on default savings effect when omitting Act is silent."
+    }
+  ]
+}
