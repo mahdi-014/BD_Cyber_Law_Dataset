@@ -2,7 +2,7 @@
 
 A source-grounded, provenance-tracked research dataset covering **9 primary Bangladesh cyber law statutes and amendments (2006–2026)**, built from official Bangladesh Gazette PDFs (`159` pages, `332` provisions).
 
-> **Project Status:** **Paused (Pilot Draft Complete)** — Corpus verification, temporal versioning, atomic unit extraction, English dataset standardization, and pilot 5-dimension LLM draft annotation (`37` provisions / `43` records) are complete. Human annotation, agreement evaluation, and downstream modeling have **not** started yet.
+> **Project Status:** **In Progress (`127/332` provisions / `241` atomic rule records draft-annotated)** — Corpus verification, temporal versioning, atomic unit extraction, English dataset standardization, and **5 of 9 Acts** (`ICT2006`, `ICT_AMEND_2009`, `ICT_AMEND_2013`, `CSO_AMEND_2025`, `CSA_AMEND_2026`) are 100% draft-annotated (`status: "draft_llm"`). Pilot sections (`S1–S5`) are complete for the remaining 4 Acts (`205` provisions left). Human annotation, agreement evaluation, and downstream modeling have **not** started yet.
 
 ---
 
@@ -13,7 +13,7 @@ This workspace organizes Bangladeshi cyber legislation across four traceable lay
 1. **Primary Sources (`sources/`)** — Immutable official Bengali Gazette PDFs (`9`) and secondary reference PDFs (`3`), indexed by SHA-256 checksums in `sources_manifest.csv`.
 2. **Verified Provisions (`provisions/`)** — All `332` extracted provisions in original Bengali (`provisions/original/` + CSV mirrors in `provisions/original_csv/`) and a clean, English-only international dataset (`provisions/en/`).
 3. **Temporal & Structural Layers (`temporal/`, `extracted_data/`)** — Event-based legislative amendment history (`55` events, `37` version records, `11` reconstructed versions, `10` quarantined `BLOCKED` 2013 windows) and deterministic structural/atomic segmentation (`2,173` units, `1,588` rule candidates, `3,700` character-level evidence spans).
-4. **Pilot Annotation Workspace (`annotation_workspace/draft_annotations/`)** — Five-dimension **LLM draft** annotations (`status: "draft_llm"`) for the first `5` provisions of each Act (all provisions for Acts with `<5` sections): **`37` provisions / `43` atomic rule records**, prepared for independent human review against `schemas/canonical_annotation_schema.json`.
+4. **Annotation Workspace (`annotation_workspace/draft_annotations/`)** — Five-dimension **LLM draft** annotations (`status: "draft_llm"`) covering **`127 / 332` provisions (`241` atomic rule records)** across all 9 Acts (**5 Acts 100% complete**; `S1–S5` pilot complete on the remaining 4 Acts), prepared for independent human review against `schemas/canonical_annotation_schema.json`.
 
 **Language Policy:** Primary legal authority remains the original **Bengali Gazettes** (`sources/gazettes/`). Analytical datasets (`provisions/en/`, `annotation_workspace/draft_annotations/`) are stored strictly in **English (`0` Bengali characters)** and linked back to original Bengali records via `source_text_sha256`, `pdf_pages`, and `gazette_pages`.
 
@@ -21,18 +21,18 @@ This workspace organizes Bangladeshi cyber legislation across four traceable lay
 
 ## 2. Legislative Corpus (9 Instruments, 332 Provisions)
 
-| # | `act_id` | Statute | Enactment / Gazette Date | Sections | PDF Pages | English Text Basis | Pilot Annotated |
+| # | `act_id` | Statute | Enactment / Gazette Date | Sections | PDF Pages | English Text Basis | Draft Annotated |
 | - | --- | --- | --- | ---: | ---: | --- | --- |
-| 1 | `ICT2006` | Information and Communication Technology Act, 2006 (Act 39 of 2006) | `2006-10-08` | 90 | 35 | Faithful translation from BN Gazette | `S1–S5` (6 records) |
-| 2 | `ICT_AMEND_2009` | ICT (Amendment) Act, 2009 (Act 41 of 2009) | `2009-07-09` *(eff. `2006-10-08`)* | 2 | 2 | Faithful translation from BN Gazette | `S1–S2` (2 records) |
-| 3 | `ICT_AMEND_2013` | ICT (Amendment) Act, 2013 (Act 42 of 2013) | `2013-10-09` | 10 | 3 | Faithful translation from BN Gazette | `S1–S5` (5 records) |
-| 4 | `DSA2018` | Digital Security Act, 2018 (Act 46 of 2018) | `2018-10-08` | 62 | 24 | Official Govt. English Gazette (`S.R.O. 310-Law/2019`) | `S1–S5` (6 records) |
-| 5 | `CSA2023` | Cyber Security Act, 2023 | `2023-09-18` | 60 | 24 | Faithful translation from BN Gazette | `S1–S5` (6 records) |
-| 6 | `CSO2025` | Cyber Security Ordinance, 2025 (Ord. 25 of 2025) | `2025-05-21` | 51 | 32 | Faithful translation from BN Gazette | `S1–S5` (6 records) |
-| 7 | `CSO_AMEND_2025` | Cyber Security (Amendment) Ordinance, 2025 (Ord. 54 of 2025) | `2025-10-22` | 3 | 2 | Faithful translation from BN Gazette | `S1–S3` (4 records) |
-| 8 | `CSA2026` | Cyber Security Act, 2026 (Act 81 of 2026) | `2026-04-10` *(eff. `2025-05-21`)* | 52 | 36 | Faithful translation from BN Gazette | `S1–S5` (6 records) |
-| 9 | `CSA_AMEND_2026` | Cyber Security (Amendment) Act, 2026 (Act 99 of 2026) | `2026-07-01` | 2 | 1 | Faithful translation from BN Gazette | `S1–S2` (2 records) |
-| | **Total** | **9 Instruments** | **2006–2026** | **332** | **159** | **English-only (`0` BN chars)** | **37 provisions (43 records)** |
+| 1 | `ICT2006` | Information and Communication Technology Act, 2006 (Act 39 of 2006) | `2006-10-08` | 90 | 35 | Faithful translation from BN Gazette | **`90/90` (196 records — DONE)** |
+| 2 | `ICT_AMEND_2009` | ICT (Amendment) Act, 2009 (Act 41 of 2009) | `2009-07-09` *(eff. `2006-10-08`)* | 2 | 2 | Faithful translation from BN Gazette | **`2/2` (2 records — DONE)** |
+| 3 | `ICT_AMEND_2013` | ICT (Amendment) Act, 2013 (Act 42 of 2013) | `2013-10-09` | 10 | 3 | Faithful translation from BN Gazette | **`10/10` (13 records — DONE)** |
+| 4 | `DSA2018` | Digital Security Act, 2018 (Act 46 of 2018) | `2018-10-08` | 62 | 24 | Official Govt. English Gazette (`S.R.O. 310-Law/2019`) | `5/62` (`S1–S5`, 6 records) |
+| 5 | `CSA2023` | Cyber Security Act, 2023 | `2023-09-18` | 60 | 24 | Faithful translation from BN Gazette | `5/60` (`S1–S5`, 6 records) |
+| 6 | `CSO2025` | Cyber Security Ordinance, 2025 (Ord. 25 of 2025) | `2025-05-21` | 51 | 32 | Faithful translation from BN Gazette | `5/51` (`S1–S5`, 6 records) |
+| 7 | `CSO_AMEND_2025` | Cyber Security (Amendment) Ordinance, 2025 (Ord. 54 of 2025) | `2025-10-22` | 3 | 2 | Faithful translation from BN Gazette | **`3/3` (4 records — DONE)** |
+| 8 | `CSA2026` | Cyber Security Act, 2026 (Act 81 of 2026) | `2026-04-10` *(eff. `2025-05-21`)* | 52 | 36 | Faithful translation from BN Gazette | `5/52` (`S1–S5`, 6 records) |
+| 9 | `CSA_AMEND_2026` | Cyber Security (Amendment) Act, 2026 (Act 99 of 2026) | `2026-07-01` | 2 | 1 | Faithful translation from BN Gazette | **`2/2` (2 records — DONE)** |
+| | **Total** | **9 Instruments** | **2006–2026** | **332** | **159** | **English-only (`0` BN chars)** | **`127/332` (241 records)** |
 
 > **Missing Primary Source:** `ICT (Amendment) Ordinance, 2013` (`Ordinance No. 4 of 2013`), referenced by `ICT_AMEND_2013` s. 10, is not available in `sources/gazettes/`. See `sources/missing_sources.md`.
 
@@ -46,8 +46,8 @@ This workspace organizes Bangladeshi cyber legislation across four traceable lay
 4. **Event-Based Temporal Versioning** — Modeled `55` legislative events, `16` amendment operations, and `37` provision version records (`16` original, `11` deterministically reconstructed derived versions, `10` quarantined `BLOCKED` 2013 intervals) in `temporal/`.
 5. **Structural & Atomic Unit Extraction** — Segmented original and reconstructed provisions into `2,173` structural units, `1,588` atomic rule candidates, and `3,700` zero-based character-offset evidence spans in `extracted_data/`.
 6. **English-Only Dataset Construction** — Built `provisions/en/` (`332` sections): used the official government English text for `DSA2018` (`62/62`, polishing PDF kerning/hyphenation artifacts including `Act V of 1898`), and produced faithful English translations from the verified Bengali Gazettes for the remaining 8 Acts (`270/270`), retaining exact `source_text_sha256` links to `provisions/original/`.
-7. **Pilot Five-Dimension Draft Annotation** — Annotated `37` pilot provisions (`43` records, splitting multi-rule sections such as `S5` and `CSO_AMEND_2025_S3`) **one by one with explicit user approval** into `annotation_workspace/draft_annotations/*.json`, marked strictly as `status: "draft_llm"` pending human review.
-8. **End-to-End 3-Layer Cross-Check** — Verified PDF checksums & page bounds → original BN SHA-256 & CSV parity → English dataset parity & `DSA_2018_ref.pdf` anchor match → draft annotation quotes, succession refs, dates, and schema compliance.
+7. **Five-Dimension Draft Annotation (Pilot + Full ICT 2006 Family)** — Annotated `37` initial pilot provisions one by one, then completed all remaining sections of `ICT2006` (`S6–S90`, 7 verified batches, exact contiguous `evidence_quote_en` substrings with `0` ellipses) and `ICT_AMEND_2013` (`S6–S10`), reaching **`127 / 332` provisions (`241` records)** in `annotation_workspace/draft_annotations/*.json` — all explicitly marked `status: "draft_llm"` pending human review.
+8. **End-to-End Cross-Check Validation** — Verified PDF checksums & page bounds → original BN SHA-256 & CSV parity → English dataset parity & `DSA_2018_ref.pdf` anchor match → `ICT2006` (`90/90`, `196` records) and `ICT_AMEND_2013` (`10/10`, `13` records) exact quotes, `5_succession` edges, `2013` `BLOCKED` window flags, and schema compliance (`0` errors).
 
 ---
 
@@ -98,16 +98,16 @@ BD_Cyber_Law_Dataset/
 ├── schemas/
 │   └── canonical_annotation_schema.json     # Canonical Annotation Schema v2.0 (JSON Schema)
 └── annotation_workspace/
-    └── draft_annotations/                   # Pilot 5-dimension LLM draft annotations (37 provisions / 43 records)
-        ├── ict_act_2006.json                # 5 provisions, 6 records
-        ├── ict_amendment_2009.json          # 2 provisions, 2 records
-        ├── ict_amendment_2013.json          # 5 provisions, 5 records
-        ├── dsa_2018.json                    # 5 provisions, 6 records
-        ├── csa_2023.json                    # 5 provisions, 6 records
-        ├── cso_2025.json                    # 5 provisions, 6 records
-        ├── cso_amendment_2025.json          # 3 provisions, 4 records
-        ├── csa_2026.json                    # 5 provisions, 6 records
-        └── csa_amendment_2026.json          # 2 provisions, 2 records
+    └── draft_annotations/                   # 5-dimension LLM draft annotations (127/332 provisions, 241 records)
+        ├── ict_act_2006.json                # 90/90 provisions, 196 records (DONE)
+        ├── ict_amendment_2009.json          #  2/ 2 provisions,   2 records (DONE)
+        ├── ict_amendment_2013.json          # 10/10 provisions,  13 records (DONE)
+        ├── dsa_2018.json                    #  5/62 provisions,   6 records (pilot)
+        ├── csa_2023.json                    #  5/60 provisions,   6 records (pilot)
+        ├── cso_2025.json                    #  5/51 provisions,   6 records (pilot)
+        ├── cso_amendment_2025.json          #  3/ 3 provisions,   4 records (DONE)
+        ├── csa_2026.json                    #  5/52 provisions,   6 records (pilot)
+        └── csa_amendment_2026.json          #  2/ 2 provisions,   2 records (DONE)
 ```
 
 ---
@@ -144,10 +144,10 @@ Each entry in `annotation_workspace/draft_annotations/*.json` represents **one a
 }
 ```
 
-**Pilot Distribution (`43` records):**
-- `deontic_modality`: `NO_EXPLICIT_NORM` (21), `OBLIGATION` (16), `PERMISSION` (5), `PROHIBITION` (1)
-- `5_succession[].relation`: `REPEALS` (28), `SAVES` (16), `AMENDS` (8), `CORRESPONDS_TO` (6), `INSERTS` (1), `OMITS` (1)
-- Flagged for review: `uncertainty_flag: true` (`27/43`), `temporal_uncertainty: true` (`20/43`)
+**Current Distribution (`127` provisions / `241` records):**
+- `deontic_modality`: `OBLIGATION` (84), `NO_EXPLICIT_NORM` (62), `PERMISSION` (61), `PROHIBITION` (30), `PRIVILEGE_LIBERTY` (4)
+- `5_succession[].relation`: `REPEALS` (41), `SAVES` (29), `AMENDS` (21), `CORRESPONDS_TO` (6), `INSERTS` (3), `OMITS` (2)
+- Flagged for review: `uncertainty_flag: true` (`89/241`), `temporal_uncertainty: true` (`53/241`)
 
 ---
 
@@ -157,11 +157,13 @@ Each entry in `annotation_workspace/draft_annotations/*.json` represents **one a
 - `sources_manifest.csv` ↔ PDF SHA-256: `12/12` match; `159` Gazette pages in range.
 - `provisions/original/` ↔ `all_9_acts_full.json` ↔ `original_csv/` (`11` files): `332/332` SHA-256, text, and word-count match.
 - `provisions/original/` ↔ `provisions/en/` (`*_en.json`, `all_9_acts_en_full.json`, `all_9_acts_en_full.csv`): `332/332` provenance SHA-256, dates, pages, and `en_word_count` match; `0` Bengali chars; `0` placeholders. Spacing typo `Act Vof 1898` fixed to `Act V of 1898` across `dsa_2018_en.json`, `all_9_acts_en_full.json`, `all_9_acts_en_full.csv`, and `draft_annotations/dsa_2018.json`.
-- `annotation_workspace/draft_annotations/`: `9/9` files, `37/37` provisions, `43/43` records match `text_en` verbatim; `21/21` conditions, `43/43` deontic quotes (`14` multi-segment via `...`), and `60/60` succession references/quotes verified.
+- `annotation_workspace/draft_annotations/`: `9/9` files, `127/332` provisions, `241/241` records match `text_en` verbatim (`0` Bengali chars, `0` placeholders).
+  - `ICT2006` (`90/90`, `196` records): `S6–S90` quotes are `190/190` exact contiguous substrings (`0` ellipses); `34/34` succession edges verified (`ICT_AMEND_2009_S2`: `S18`; `ICT_AMEND_2013_S2–S9`: `S54, S56, S57, S61, S69, S75, S76, S80`; `DSA2018_S61` repeal/savings: `S54–S57, S66`); all `10` `2013` `BLOCKED`-window sections flagged `temporal_uncertainty: true`.
+  - `ICT_AMEND_2013` (`10/10`, `13` records): `S6–S10` exact contiguous quotes verified; `S10` repeal/savings of missing `Ordinance No. 4 of 2013` leaves `related_provision_id: null` rather than fabricating an ID.
 - `temporal/` original version SHAs: `16/16` match (`11` derived, `10` `BLOCKED`); `extracted_data/atomic_units.json` original SHAs: `1,978/1,978` match (`134` derived `*_v2`, `61` wrappers).
 
 **Known Limitations (preserve for transparency):**
-- **No human gold labels yet:** All `43` pilot records are `draft_llm`, not human-verified gold data.
+- **No human gold labels yet:** All `241` draft records (`127` provisions) are `draft_llm`, not human-verified gold data.
 - **Missing historical source:** `Ordinance No. 4 of 2013` is missing; `10` affected 2013 intervals remain `BLOCKED`.
 - **Legacy PDF encoding:** 8 of 9 Bengali Gazette PDFs use legacy Bijoy encoding (non-Unicode text layer); only `05_2023-09-18_CSA_2023.pdf` contains Unicode Bengali text.
 - **Legal review flags on English translations:** 8 of 9 Acts are faithful translations pending formal legal review (`DSA2018` uses the official English Gazette). Minor OCR artifacts in parenthesized terms/citations inside `CSO2025_S2`, `CSO2025_S25`, `CSA2026_S2`, and `CSA2026_S25` are flagged for final visual verification.
@@ -172,9 +174,9 @@ Each entry in `annotation_workspace/draft_annotations/*.json` represents **one a
 ## 7. Next Steps (When Resuming)
 
 1. **Standardize Pilot Draft Conventions** — Resolve the 4 minor consistency items above in `annotation_workspace/draft_annotations/`.
-2. **Independent Human Calibration & Adjudication** — Have two independent human annotators review the `37` pilot provisions (separating annotator files so judgments remain independent), compute inter-annotator agreement (Cohen's Kappa, F1, span overlap), and adjudicate disagreements via a qualified legal reviewer.
+2. **Independent Human Calibration & Adjudication** — Have two independent human annotators review the draft annotations (separating annotator files so judgments remain independent), compute inter-annotator agreement (Cohen's Kappa, F1, span overlap), and adjudicate disagreements via a qualified legal reviewer.
 3. **Final Legal Verification of Translations & Gaps** — Visually verify the OCR-flagged clauses (`CSO2025`/`CSA2026` ss. 2 & 25), review non-official English translations, and acquire `Ordinance No. 4 of 2013` if published online/in archives.
-4. **Scale Provision & Pair Annotations** — Expand `five_dimensions` annotations beyond `S5` (remaining `295` provisions) and create verified cross-provision relation/pair annotations (`RELATED` / `NOT_RELATED` / `UNCERTAIN`; `COMPATIBLE` / `CONTRADICTION` / `EXCEPTION` / `UNDETERMINED` / `NOT_APPLICABLE`).
+4. **Scale Remaining Draft & Pair Annotations** — Complete `five_dimensions` annotations for the remaining **`205` provisions** (`DSA2018`: 57, `CSA2023`: 55, `CSO2025`: 46, `CSA2026`: 47) and create verified cross-provision relation/pair annotations (`RELATED` / `NOT_RELATED` / `UNCERTAIN`; `COMPATIBLE` / `CONTRADICTION` / `EXCEPTION` / `UNDETERMINED` / `NOT_APPLICABLE`).
 5. **Evaluation & Modeling** — Only after human-approved gold data is finalized, proceed to benchmark splits, error-injection experiments, and model evaluation.
 
 ---

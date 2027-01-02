@@ -225,5 +225,381 @@
       "uncertainty_flag": true,
       "uncertainty_note": "Pure amending/substitution rule: reviewers should confirm NO_EXPLICIT_NORM vs. OBLIGATION."
     }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S6",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 6,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 69 of Act 39 of 2006",
+    "text_en": "6. Amendment of section 69 of Act No. 39 of 2006.—In sub-section (1) of section 69 of the said Act, for the word \"and\", the word \"or\" shall be substituted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting ICT Act 2006, s. 69(1))",
+        "action": "substitute 'or' for 'and' between police report and Controller prior approval",
+        "object": "sub-section (1) of section 69 of ICT Act 2006",
+        "jurisdiction": "Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "In sub-section (1) of section 69 of the said Act, for the word \"and\", the word \"or\" shall be substituted."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Target ICT2006_S69 was NOT repealed by DSA 2018 s. 61(1). Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "ICT2006_S69",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "In sub-section (1) of section 69 of the said Act, for the word \"and\", the word \"or\" shall be substituted."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2027-01-02",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure substitution clause coded as NO_EXPLICIT_NORM (consistent with S2-S5); human reviewers should confirm NO_EXPLICIT_NORM vs. OBLIGATION. Substantively relaxes the Tribunal cognizance requirement from conjunctive ('and') to disjunctive ('or')."
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S7",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 7,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 75 of Act 39 of 2006",
+    "text_en": "7. Amendment of section 75 of Act No. 39 of 2006.—In sub-section (2) of section 75 of the said Act, for the word \"and\", the word \"or\" shall be substituted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting ICT Act 2006, s. 75(2))",
+        "action": "substitute 'or' for 'and' between police report and Controller prior approval",
+        "object": "sub-section (2) of section 75 of ICT Act 2006",
+        "jurisdiction": "Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "In sub-section (2) of section 75 of the said Act, for the word \"and\", the word \"or\" shall be substituted."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Target ICT2006_S75 was NOT repealed by DSA 2018 s. 61(1). Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "ICT2006_S75",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "In sub-section (2) of section 75 of the said Act, for the word \"and\", the word \"or\" shall be substituted."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2027-01-02",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Pure substitution clause coded as NO_EXPLICIT_NORM (consistent with S2-S6); human reviewers should confirm NO_EXPLICIT_NORM vs. OBLIGATION. Relaxes Court of Session cognizance requirement from conjunctive ('and') to disjunctive ('or')."
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S8",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 8,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 76 of Act 39 of 2006",
+    "text_en": "8. Amendment of section 76 of Act No. 39 of 2006.—In section 76 of the said Act—\n(a) after sub-section (1), the following sub-sections (1a) and (1b) shall be inserted, namely—\n\"(1a) Notwithstanding anything contained in sub-section (1), no offence under this Act shall be investigated simultaneously by the Controller or any officer authorized by him and any police officer mentioned in the said sub-section.\n(1b) If at any stage of the investigation of a case it appears necessary, in the interest of proper investigation of that case, that the responsibility of conducting the investigation be transferred—\n  (a) from the police officer to the Controller or an officer authorized by him; or\n  (b) from the Controller or an officer authorized by him to the police officer,\nthen the Government or, as the case may be, the Cyber Tribunal may, by order, transfer the investigation from the police officer to the Controller or an officer authorized by him, or from the Controller or an officer authorized by him to the police officer.\".\n(b) for sub-section (2), the following sub-section (2) shall be substituted, namely—\n\"(2) Offences mentioned in sections—\n  (a) 54, 56, 57, and 61 shall be cognizable and non-bailable; and\n  (b) 55, 58, 59, 60, 62, 63, 64, and 65 shall be non-cognizable and bailable.\".",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "Controller / authorized officer and police officer mentioned in s. 76(1)",
+        "action": "not investigate any offence under this Act simultaneously",
+        "object": "investigation of any offence under ICT Act 2006",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "PROHIBITION",
+        "evidence_quote_en": "no offence under this Act shall be investigated simultaneously by the Controller or any officer authorized by him and any police officer mentioned in the said sub-section."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Inserts sub-section (1a) into ICT2006_S76 (NOT repealed by DSA 2018). Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "INSERTS",
+          "related_provision_id": "ICT2006_S76",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "after sub-section (1), the following sub-sections (1a) and (1b) shall be inserted, namely—"
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2027-01-02",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S8",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 8,
+    "rule_seq": 2,
+    "heading_en": "Amendment of section 76 of Act 39 of 2006",
+    "text_en": "8. Amendment of section 76 of Act No. 39 of 2006.—In section 76 of the said Act—\n(a) after sub-section (1), the following sub-sections (1a) and (1b) shall be inserted, namely—\n\"(1a) Notwithstanding anything contained in sub-section (1), no offence under this Act shall be investigated simultaneously by the Controller or any officer authorized by him and any police officer mentioned in the said sub-section.\n(1b) If at any stage of the investigation of a case it appears necessary, in the interest of proper investigation of that case, that the responsibility of conducting the investigation be transferred—\n  (a) from the police officer to the Controller or an officer authorized by him; or\n  (b) from the Controller or an officer authorized by him to the police officer,\nthen the Government or, as the case may be, the Cyber Tribunal may, by order, transfer the investigation from the police officer to the Controller or an officer authorized by him, or from the Controller or an officer authorized by him to the police officer.\".\n(b) for sub-section (2), the following sub-section (2) shall be substituted, namely—\n\"(2) Offences mentioned in sections—\n  (a) 54, 56, 57, and 61 shall be cognizable and non-bailable; and\n  (b) 55, 58, 59, 60, 62, 63, 64, and 65 shall be non-cognizable and bailable.\".",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "the Government or the Cyber Tribunal",
+        "action": "transfer investigation responsibility between police officer and Controller/authorized officer by order",
+        "object": "responsibility of conducting investigation",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "yes",
+        "text_en": "If at any stage of the investigation of a case it appears necessary, in the interest of proper investigation of that case, that the responsibility of conducting the investigation be transferred—\n  (a) from the police officer to the Controller or an officer authorized by him; or\n  (b) from the Controller or an officer authorized by him to the police officer,"
+      },
+      "3_deontic": {
+        "deontic_modality": "PERMISSION",
+        "evidence_quote_en": "then the Government or, as the case may be, the Cyber Tribunal may, by order, transfer the investigation from the police officer to the Controller or an officer authorized by him, or from the Controller or an officer authorized by him to the police officer."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Inserts sub-section (1b) into ICT2006_S76 (NOT repealed by DSA 2018). Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "INSERTS",
+          "related_provision_id": "ICT2006_S76",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "after sub-section (1), the following sub-sections (1a) and (1b) shall be inserted, namely—"
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2027-01-02",
+      "uncertainty_flag": false,
+      "uncertainty_note": null
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S8",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 8,
+    "rule_seq": 3,
+    "heading_en": "Amendment of section 76 of Act 39 of 2006",
+    "text_en": "8. Amendment of section 76 of Act No. 39 of 2006.—In section 76 of the said Act—\n(a) after sub-section (1), the following sub-sections (1a) and (1b) shall be inserted, namely—\n\"(1a) Notwithstanding anything contained in sub-section (1), no offence under this Act shall be investigated simultaneously by the Controller or any officer authorized by him and any police officer mentioned in the said sub-section.\n(1b) If at any stage of the investigation of a case it appears necessary, in the interest of proper investigation of that case, that the responsibility of conducting the investigation be transferred—\n  (a) from the police officer to the Controller or an officer authorized by him; or\n  (b) from the Controller or an officer authorized by him to the police officer,\nthen the Government or, as the case may be, the Cyber Tribunal may, by order, transfer the investigation from the police officer to the Controller or an officer authorized by him, or from the Controller or an officer authorized by him to the police officer.\".\n(b) for sub-section (2), the following sub-section (2) shall be substituted, namely—\n\"(2) Offences mentioned in sections—\n  (a) 54, 56, 57, and 61 shall be cognizable and non-bailable; and\n  (b) 55, 58, 59, 60, 62, 63, 64, and 65 shall be non-cognizable and bailable.\".",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "offences under specified sections of ICT Act 2006",
+        "action": "classify ss. 54, 56, 57, and 61 as cognizable and non-bailable, and ss. 55, 58, 59, 60, 62, 63, 64, and 65 as non-cognizable and bailable",
+        "object": "sub-section (2) of section 76 of ICT Act 2006",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "Offences mentioned in sections—\n  (a) 54, 56, 57, and 61 shall be cognizable and non-bailable; and\n  (b) 55, 58, 59, 60, 62, 63, 64, and 65 shall be non-cognizable and bailable."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Substitutes sub-section (2) of ICT2006_S76 (NOT repealed by DSA 2018). Note ss. 54, 55, 56, 57 referenced inside this list were later repealed on 2018-10-08 by DSA 2018 s. 61(1). Interim Ordinance No. 4 of 2013 is missing."
+      },
+      "5_succession": [
+        {
+          "relation": "AMENDS",
+          "related_provision_id": "ICT2006_S76",
+          "target_scope": "sub_section",
+          "certainty": "explicit",
+          "evidence_quote_en": "for sub-section (2), the following sub-section (2) shall be substituted, namely—"
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2027-01-02",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Statutory classification rule substituting ICT2006_S76(2); human reviewers should note that section 66 is omitted from both clauses (a) and (b), and that sections 54, 55, 56, and 57 were subsequently repealed by DSA 2018 s. 61(1)."
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S9",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 9,
+    "rule_seq": 1,
+    "heading_en": "Amendment of section 80 of Act 39 of 2006",
+    "text_en": "9. Amendment of section 80 of Act No. 39 of 2006.—In section 80 of the said Act—\n(a) in the marginal note, the words \"public places, etc.\" and the comma shall be omitted; and\n(b) the word \"public\" shall be omitted.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "legislative amendment (affecting ICT Act 2006, s. 80)",
+        "action": "omit 'public places, etc.' (and comma) from the marginal note and omit 'public' from the body of section 80",
+        "object": "section 80 of ICT Act 2006",
+        "jurisdiction": "Bangladesh (amending ICT Act 2006)"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "In section 80 of the said Act—\n(a) in the marginal note, the words \"public places, etc.\" and the comma shall be omitted; and\n(b) the word \"public\" shall be omitted."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Target ICT2006_S80 was NOT repealed by DSA 2018 s. 61(1). Interim Ordinance No. 4 of 2013 is missing from corpus."
+      },
+      "5_succession": [
+        {
+          "relation": "OMITS",
+          "related_provision_id": "ICT2006_S80",
+          "target_scope": "section",
+          "certainty": "explicit",
+          "evidence_quote_en": "In section 80 of the said Act—\n(a) in the marginal note, the words \"public places, etc.\" and the comma shall be omitted; and\n(b) the word \"public\" shall be omitted."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2027-01-02",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Partial omission clause (removes 'public' qualifier, expanding search/seizure/arrest scope beyond public places) coded as NO_EXPLICIT_NORM; human reviewers should verify OMITS vs. AMENDS and NO_EXPLICIT_NORM vs. OBLIGATION."
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S10",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 10,
+    "rule_seq": 1,
+    "heading_en": "Repeal and savings",
+    "text_en": "10. Repeal and savings.—(1) The Information and Communication Technology (Amendment) Ordinance, 2013 (Ordinance No. 4 of 2013) is hereby repealed.\n(2) Notwithstanding the repeal under sub-section (1), all acts done and measures taken under the said Ordinance shall be deemed to have been done or taken under this Act.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "Parliament / ICT (Amendment) Act, 2013",
+        "action": "repeal the Information and Communication Technology (Amendment) Ordinance, 2013 (Ordinance No. 4 of 2013)",
+        "object": "ICT (Amendment) Ordinance, 2013 (Ordinance No. 4 of 2013)",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "The Information and Communication Technology (Amendment) Ordinance, 2013 (Ordinance No. 4 of 2013) is hereby repealed."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Repealed instrument (Ordinance No. 4 of 2013) is MISSING from the primary Gazette corpus (sources/missing_sources.md), so related_provision_id is null."
+      },
+      "5_succession": [
+        {
+          "relation": "REPEALS",
+          "related_provision_id": null,
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "The Information and Communication Technology (Amendment) Ordinance, 2013 (Ordinance No. 4 of 2013) is hereby repealed."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2027-01-02",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Repealed target Ordinance No. 4 of 2013 is not in the 9-Act corpus; related_provision_id is intentionally left null rather than inventing an unverified ID. Human reviewers should confirm NO_EXPLICIT_NORM vs. OBLIGATION."
+    }
+  },
+  {
+    "provision_id": "ICT_AMEND_2013_S10",
+    "act_id": "ICT_AMEND_2013",
+    "section_number": 10,
+    "rule_seq": 2,
+    "heading_en": "Repeal and savings",
+    "text_en": "10. Repeal and savings.—(1) The Information and Communication Technology (Amendment) Ordinance, 2013 (Ordinance No. 4 of 2013) is hereby repealed.\n(2) Notwithstanding the repeal under sub-section (1), all acts done and measures taken under the said Ordinance shall be deemed to have been done or taken under this Act.",
+    "five_dimensions": {
+      "1_scope": {
+        "subject": "acts done and measures taken under Ordinance No. 4 of 2013",
+        "action": "save and deem all acts done and measures taken under Ordinance No. 4 of 2013 to have been done or taken under this Act",
+        "object": "acts done and measures taken under Ordinance No. 4 of 2013",
+        "jurisdiction": "Bangladesh"
+      },
+      "2_condition": {
+        "present": "no",
+        "text_en": null
+      },
+      "3_deontic": {
+        "deontic_modality": "NO_EXPLICIT_NORM",
+        "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), all acts done and measures taken under the said Ordinance shall be deemed to have been done or taken under this Act."
+      },
+      "4_validity": {
+        "effective_from": "2013-10-09",
+        "effective_to": null,
+        "temporal_uncertainty": true,
+        "note": "Effective 2013-10-09. Saved instrument (Ordinance No. 4 of 2013) is MISSING from the primary Gazette corpus (sources/missing_sources.md), so related_provision_id is null."
+      },
+      "5_succession": [
+        {
+          "relation": "SAVES",
+          "related_provision_id": null,
+          "target_scope": "whole_act",
+          "certainty": "explicit",
+          "evidence_quote_en": "Notwithstanding the repeal under sub-section (1), all acts done and measures taken under the said Ordinance shall be deemed to have been done or taken under this Act."
+        }
+      ]
+    },
+    "review": {
+      "status": "draft_llm",
+      "annotator_id": "LLM_DRAFT",
+      "reviewer_id": null,
+      "annotated_date": "2027-01-02",
+      "uncertainty_flag": true,
+      "uncertainty_note": "Savings clause for missing Ordinance No. 4 of 2013; related_provision_id left null until primary Gazette PDF is acquired. Exact legal scope of saved interim actions requires legal expert review."
+    }
   }
 ]
